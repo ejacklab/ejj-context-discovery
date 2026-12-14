@@ -1,0 +1,56 @@
+{"at":"2026-12-14T06:54:38.122Z","id":"SI1","note":"start"}
+{"at":"2026-12-14T06:54:38.123Z","id":"SI9.prep","note":"Separate case author assigned before candidate work"}
+{"at":"2026-12-14T06:55:08.274Z","id":"SI1.1","note":"Confirmed original manifests and upstream ae81143. Corrected manifest working directory."}
+{"at":"2026-12-14T06:55:08.274Z","id":"SI9.reserve","note":"Hidden cases and scoring key hashes confirmed before drafting."}
+{"at":"2026-12-14T06:55:14.122Z","id":"SI1.2","note":"Verified signed-sheet sequence and isolated Riverside."}
+{"at":"2026-12-14T06:55:33.379Z","id":"SI1.3","note":"All ten checklist families traced to owners, sources, consumers, risks and checks."}
+{"at":"2026-12-14T06:55:44.010Z","id":"SI1.4","note":"Reproduced 22 negative controls and ten probes with six known misses."}
+{"at":"2026-12-14T06:55:44.011Z","id":"SI1","note":"valid"}
+{"at":"2026-12-14T06:55:44.011Z","id":"SI2","note":"start"}
+{"at":"2026-12-14T06:55:44.011Z","id":"SI4","note":"start"}
+{"at":"2026-12-14T06:56:30.627Z","id":"SI4.1","note":"Four source types mapped to original text, attribution and versions."}
+{"at":"2026-12-14T06:56:34.612Z","id":"SI2.1","note":"Field dictionary and visibility recorded with original graph vocabulary."}
+{"at":"2026-12-14T06:56:53.611Z","id":"SI2.2","note":"Defined four snapshot phases and honest unknowns."}
+{"at":"2026-12-14T06:56:53.612Z","id":"SI4.2","note":"Checks compare permitted original passages and source IDs with present authorization."}
+{"at":"2026-12-14T06:57:04.175Z","id":"SI4.3","note":"Classified quotations, observations, hypotheses and inferences, preserving exceptions while excluding restricted details."}
+{"at":"2026-12-14T06:57:21.234Z","id":"SI2.3","note":"Draft 2020-12 schema and strict loader accepted four synthetic snapshots."}
+{"at":"2026-12-14T06:57:33.542Z","id":"SI4.4","note":"Seven provenance tests passed. Wrong venue, shared labels and training versus live still require meaning checks."}
+{"at":"2026-12-14T06:57:33.542Z","id":"SI4","note":"valid"}
+{"at":"2026-12-14T06:57:46.466Z","id":"SI2.4","note":"Eight shape tests passed including invalid phases and historical version rejection."}
+{"at":"2026-12-14T06:57:46.467Z","id":"SI2","note":"valid"}
+{"at":"2026-12-14T06:57:46.467Z","id":"SI3","note":"start"}
+{"at":"2026-12-14T06:58:43.892Z","id":"SI3.1","note":"Scoped IDs and uniqueness defined. Equal source names alone cannot transfer approval."}
+{"at":"2026-12-14T06:58:49.392Z","id":"SI3.2","note":"Implemented catalog equality, correction cycles, budget checks, actor separation and revision checks."}
+{"at":"2026-12-14T06:59:14.809Z","id":"SI3.3","note":"Local reference and inference checks precede pinned Node helper."}
+{"at":"2026-12-14T06:59:42.702Z","id":"SI3.4","note":"Seven added tests passed after correcting expectation for missing inference note caught earlier by shape validator. Local layer reproduces prior 26 rejections."}
+{"at":"2026-12-14T06:59:42.702Z","id":"SI3","note":"valid"}
+{"at":"2026-12-14T06:59:42.703Z","id":"SI5","note":"start"}
+{"at":"2026-12-14T07:00:21.064Z","id":"SI5.1","note":"Matched effective period and new-case isolation rules recorded."}
+{"at":"2026-12-14T07:00:40.747Z","id":"SI5.2","note":"Revision comparison identifies direct dependencies and requires reassessment on new evidence."}
+{"at":"2026-12-14T07:00:52.498Z","id":"SI5.3","note":"Withdrawal requires permitted evidence only. Unresolved conflict leaves the affected finding open."}
+{"at":"2026-12-14T07:01:23.828Z","id":"SI5.4","note":"Six paired readings and six revision tests completed."}
+{"at":"2026-12-14T07:01:23.828Z","id":"SI5","note":"valid"}
+{"at":"2026-12-14T07:01:23.829Z","id":"SI6","note":"start"}
+{"at":"2026-12-14T07:02:10.065Z","id":"SI6.1","note":"Defined independent FORWARD copy and exact comparison of the reviewed brief, needs and source boundary."}
+{"at":"2026-12-14T07:02:33.188Z","id":"SI6.2","note":"Linked exact handoff and final verdict. Graph-only repairs retain unchanged coverage."}
+{"at":"2026-12-14T07:02:55.320Z","id":"SI6.3","note":"Separated assigned review from blind first pass. Required inspection evidence and recorded challenge."}
+{"at":"2026-12-14T07:03:29.757Z","id":"SI6.4","note":"16 continuity tests passed. All 32 known mutations detected in combined comparison. Four originals remained valid snapshots."}
+{"at":"2026-12-14T07:03:29.757Z","id":"SI6","note":"valid"}
+{"at":"2026-12-14T07:03:29.757Z","id":"SI7","note":"start"}
+{"at":"2026-12-14T07:03:29.758Z","id":"SI8","note":"start"}
+{"at":"2026-12-14T07:04:07.847Z","id":"SI8.1","note":"Confirmed interpreter input boundary and observed original graph and summary outputs."}
+{"at":"2026-12-14T07:04:16.990Z","id":"SI7.1","note":"Separated coverage and final routing. Absent reviewer cannot issue a decision."}
+{"at":"2026-12-14T07:04:30.946Z","id":"SI8.2","note":"All three original helper modes tested. Invalid envelope, absent check and unknown withdrawal rejected."}
+{"at":"2026-12-14T07:04:40.093Z","id":"SI7.2","note":"Attempt ledger tracks original limits, ordered dispatch history and cumulative returns."}
+{"at":"2026-12-14T07:04:56.517Z","id":"SI8.3","note":"Signed duty and deadline survive both views. Open scope retains a neutral question."}
+{"at":"2026-12-14T07:05:08.314Z","id":"SI7.3","note":"Exercised 666 unfinished, malformed, skipped and duplicate events. Four targeted interruption tests passed."}
+{"at":"2026-12-14T07:05:16.995Z","id":"SI8.4","note":"Four deliberate semantic errors passed helper structure but failed manual review."}
+{"at":"2026-12-14T07:05:16.996Z","id":"SI8","note":"valid"}
+{"at":"2026-12-14T07:05:55.732Z","id":"SI7.4","note":"Five operations tests and all 53 candidate tests passed, including exhaustion routes."}
+{"at":"2026-12-14T07:05:55.732Z","id":"SI7","note":"valid"}
+{"at":"2026-12-14T07:05:55.733Z","id":"SI9","note":"start"}
+{"at":"2026-12-14T07:05:55.881Z","id":"SI9.1","note":"Candidate checks, fixtures and protocol frozen before opening separate cases. Answer key remains withheld."}
+{"at":"2026-12-14T07:06:20.036Z","id":"SI9.2","note":"Replayed 53 tests, 32 known changes, four original controls and eight withheld cases. H07 passes structure despite a forced choice. No historical ASK receipt assumed."}
+{"at":"2026-12-14T07:08:03.089Z","id":"SI9.3","note":"First assessment recorded before key disclosure. All eight dispositions agree. Both valid controls passed. H07 requires independent meaning review."}
+{"at":"2026-12-14T07:09:40.885Z","id":"SI9.4","note":"Published the control matrix, evidence and recommendation. Repeat run matched the frozen comparison. Owner acceptance remains pending."}
+{"at":"2026-12-14T07:09:40.885Z","id":"SI9","note":"valid"}

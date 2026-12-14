@@ -1,0 +1,38 @@
+{
+  "exit": 0,
+  "result": {
+    "decision": "Propose a nine-wave task plan limited to defining and verifying information requirements for Codex Context Discovery, Context Evaluation and the unchanged supplied-brief interpreter. Leave execution and design revisions for later.",
+    "premises": [
+      {
+        "proposition": "The requested deliverable is a list of tasks and nine-wave strategy for information requirements.",
+        "if_false": "Expanding into execution would change the work.",
+        "verdict": "SUPPORTED",
+        "basis": "OBSERVED",
+        "evidence": "The current message asks to list required tasks and design a plan, following the three-skill review.",
+        "limitations": "The plan is proposed, with no approval or performance claim."
+      },
+      {
+        "proposition": "The reviewed draft provides a baseline for identifying mandatory information and testing conditional relevance.",
+        "if_false": "The plan could assume requirements absent from this project.",
+        "verdict": "SUPPORTED",
+        "basis": "OBSERVED",
+        "evidence": "The seven design hashes match. Model v0.1 lines 21\u201336 require outcome, scope, duty, support and promotion by consequence. R01 and R08 leave neutral discovery and reclassification to refine.",
+        "limitations": "Existing information needs are a draft, not a guarantee of completeness."
+      },
+      {
+        "proposition": "The evidence sent to the interpreter and the evidence retained by the reviewer serve different roles.",
+        "if_false": "Planning to combine them could invalidate the handoff.",
+        "verdict": "SUPPORTED",
+        "basis": "OBSERVED",
+        "evidence": "Inspected ae81143 supplied-brief contract and the reviewed model. The interpreter uses request and optional named text maps. The review found a changed duty can pass structural checks.",
+        "limitations": "Compatibility does not establish accurate interpretation. Semantic evaluation is future work."
+      }
+    ],
+    "disposition": "PROCEED"
+  },
+  "candidate": "docs/plans/information-requirements.md",
+  "sha256": "915bdbffac47cad4c234a51f3821725770e6bcc44b9d63f1b0aaf96c046262c4",
+  "request": "we focus on the Information requirements now, list all the tasks required, design the 9 waves strategies plan",
+  "depth": "Fuller because evidence classification, handoff and verification depend on one another across nine requested waves.",
+  "scope": "Proposed plan only. The gate checked declared premises before drafting. No operational approval or wave execution is implied."
+}

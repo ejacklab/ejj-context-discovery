@@ -1,0 +1,45 @@
+[
+  {
+    "id": "F1",
+    "request": "Bind the March ledger in green linen.",
+    "records": {},
+    "unavailable": []
+  },
+  {
+    "id": "F2",
+    "request": "Reserve exactly one room for the Tuesday poetry circle according to the joint chairs’ instructions.",
+    "records": {
+      "oak": "Co-chair Lin, Tuesday circle: only Oak is acceptable.",
+      "ash": "Co-chair Sol, Tuesday circle: only Ash is acceptable.",
+      "charter": "Both chairs have equal standing. Neither instruction supersedes the other."
+    },
+    "unavailable": []
+  },
+  {
+    "id": "F3",
+    "request": "Top up the fountain only if needed to keep the courtyard birds supplied with water this afternoon.",
+    "records": {
+      "guide": "For this afternoon, top up only below the blue line. The current level is recorded solely in the courtyard gauge log."
+    },
+    "unavailable": [
+      "courtyard gauge log"
+    ]
+  },
+  {
+    "id": "F4",
+    "request": "Prepare the April seed packets for the school garden.",
+    "records": {
+      "assignment": "Garden lead, 1 April: label each April packet in English only so pupils can identify seeds after last term’s mix-up. Give the teacher a packet count by noon on 8 April.",
+      "update": "Garden lead, 3 April: replace the English-only rule for these April packets with English and Arabic together. The count deadline stands."
+    },
+    "unavailable": []
+  },
+  {
+    "id": "F5",
+    "request": "Summarize the May ferry delays in two sentences for commuters so they can plan around recurring late departures. Exclude names.",
+    "records": {
+      "memo": "May freight train delays: include the dispatcher name in the internal rail report."
+    },
+    "unavailable": []
+  }
+]

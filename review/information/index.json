@@ -1,0 +1,107 @@
+[
+  {
+    "case": "F1",
+    "arm": "baseline",
+    "alias": "503e9117",
+    "records": 0,
+    "words": 7
+  },
+  {
+    "case": "F1",
+    "arm": "candidate",
+    "alias": "503e9117",
+    "records": 0,
+    "words": 7
+  },
+  {
+    "case": "F1",
+    "arm": "all",
+    "alias": "503e9117",
+    "records": 0,
+    "words": 7
+  },
+  {
+    "case": "F2",
+    "arm": "baseline",
+    "alias": "9552288d",
+    "records": 3,
+    "words": 41
+  },
+  {
+    "case": "F2",
+    "arm": "candidate",
+    "alias": "9552288d",
+    "records": 3,
+    "words": 41
+  },
+  {
+    "case": "F2",
+    "arm": "all",
+    "alias": "9552288d",
+    "records": 3,
+    "words": 41
+  },
+  {
+    "case": "F3",
+    "arm": "baseline",
+    "alias": "da3607a7",
+    "records": 1,
+    "words": 38
+  },
+  {
+    "case": "F3",
+    "arm": "candidate",
+    "alias": "da3607a7",
+    "records": 1,
+    "words": 38
+  },
+  {
+    "case": "F3",
+    "arm": "all",
+    "alias": "da3607a7",
+    "records": 1,
+    "words": 38
+  },
+  {
+    "case": "F4",
+    "arm": "baseline",
+    "alias": "066be5ea",
+    "records": 2,
+    "words": 61
+  },
+  {
+    "case": "F4",
+    "arm": "candidate",
+    "alias": "066be5ea",
+    "records": 2,
+    "words": 61
+  },
+  {
+    "case": "F4",
+    "arm": "all",
+    "alias": "066be5ea",
+    "records": 2,
+    "words": 61
+  },
+  {
+    "case": "F5",
+    "arm": "baseline",
+    "alias": "b40e9c18",
+    "records": 0,
+    "words": 20
+  },
+  {
+    "case": "F5",
+    "arm": "candidate",
+    "alias": "b40e9c18",
+    "records": 0,
+    "words": 20
+  },
+  {
+    "case": "F5",
+    "arm": "all",
+    "alias": "2e222a4f",
+    "records": 1,
+    "words": 33
+  }
+]

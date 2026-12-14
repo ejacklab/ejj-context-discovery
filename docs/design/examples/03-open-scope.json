@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1",
+  "caseId": "riverside",
+  "revision": 2,
+  "producers": ["collector", "interpreter"],
+  "allowedSources": ["Current request, supplied calendar and handover", "Friday's assignment register"],
+  "budget": {"maxLookups": 2, "maxReturns": 2, "returnsUsed": 0},
+  "input": {
+    "request": "Skip Riverside in this Friday's reminder run.",
+    "context": {
+      "calendar": "Riverside has two separate Friday reminders for the library and the pool. The label is shared and has no default."
+    },
+    "evidence": {
+      "handover": "The desk received no program tag. The screen shows training data only."
+    }
+  },
+  "catalog": [
+    {"id": "request", "locator": "Current message"},
+    {"id": "calendar", "locator": "Attached Friday calendar, Riverside row"},
+    {"id": "handover", "locator": "Attached desk handover, paragraph 2"}
+  ],
+  "needs": [
+    {"id": "n1", "topic": "outcome", "question": "What result is requested?", "priority": "must", "status": "supported", "refs": ["request"], "note": "Omit Riverside from the applicable run this Friday."},
+    {"id": "n2", "topic": "scope", "question": "Which programs are covered?", "priority": "must", "status": "open", "refs": ["request", "calendar", "handover"], "note": "The shared label could cover one or both."},
+    {"id": "n3", "topic": "duty", "question": "How long does the exclusion apply?", "priority": "must", "status": "supported", "refs": ["request"], "note": "Only this Friday is named."},
+    {"id": "n4", "topic": "purpose", "question": "Why skip Riverside?", "priority": "should", "status": "open", "refs": ["request"], "note": "No reason supplied. This alone requires no question."}
+  ],
+  "lookups": [
+    {"actor": "collector", "need": "n2", "target": "Friday's assignment register for Riverside", "result": "unavailable", "note": "Register unavailable in this session."}
+  ],
+  "graph": {
+    "nodes": [
+      {"id": "skip", "roles": ["request", "limit"], "text": "Skip Riverside in this Friday's reminder run.", "refs": ["request"]},
+      {"id": "runs", "roles": ["state"], "text": "The library and pool share a label with no default. No program tag was received.", "refs": ["calendar", "handover"]},
+      {"id": "live", "roles": ["state"], "text": "The training screen does not establish live delivery status.", "refs": ["handover"], "basis": "inference", "note": "The screen contains only training data."},
+      {"id": "coverage", "roles": ["gap"], "text": "Which Friday programs the exclusion covers remains open.", "refs": ["request", "calendar", "handover"], "basis": "inference", "note": "Neither the label nor the handover establishes coverage or excludes joint scope."},
+      {"id": "why", "roles": ["gap"], "text": "The reason for the exclusion is unspecified.", "refs": ["request"]}
+    ],
+    "edges": [],
+    "checks": [],
+    "question": "Which of this Friday's reminder runs should skip Riverside?"
+  },
+  "review": {
+    "revision": 2,
+    "reviewer": "reviewer",
+    "decision": "ASK",
+    "inspected": ["request", "calendar", "handover"],
+    "challenge": "Could a default or a single-program restriction narrow coverage? The calendar explicitly rules out a default and gives no exclusivity rule.",
+    "affected": ["n2"],
+    "reason": "The register is unavailable. Only the coverage gap changes the requested exclusion. The graph leaves live status unverified and asks one scope question."
+  }
+}

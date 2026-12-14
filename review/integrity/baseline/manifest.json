@@ -1,0 +1,23 @@
+{
+  "version": "si-baseline-v1",
+  "localHead": "05107a9dadb064f6b478e9c5a47df4267e685203",
+  "upstream": "ae81143adcc08cc6c4d2c0593c2fe85ae66f7463",
+  "tools": [
+    "Python 3.12.14",
+    "jsonschema 4.26.0",
+    "PyYAML 6.0.3",
+    "Node 24.22.3"
+  ],
+  "inputs": "inputs.sha256",
+  "helper": "upstream.sha256",
+  "sha256": {
+    "check_review.py": "efe4bc5e9a241bdabc8b05de6c8101ed347e0de652caf9beac9faacf5bbdd311",
+    "expected.txt": "e8cba5b5d18d73d039a3e5ad7ee7841f99c4dec065e58656d6ae5c174739dcde",
+    "inputs.sha256": "a5a33e20d315908de61f76f08f1af8ff681df0002e0f977109ea728daeb31e82",
+    "replay.sh": "b5eb08be780d830fa1adda06144dc57de4051c7925107042d3ce5224628899b3",
+    "results.txt": "0f629b3fd63d9b52847f56e5fc7872425c5a4979a8db1ea750dc89228ebcd3ed",
+    "sequence.py": "1facb85205c686b7d82e96c077cfe6ff082affe641d0cc89990d09833394789c",
+    "upstream.sha256": "661f4d331bd382a20aed9ea5b8dd909789cd418133cd441ae46b0ec40fc0156e",
+    "verify_design.py": "cac1844f18e6efb8a5b5e20864f7a02ec31b316817b0e4deff4736fc8ed213ab"
+  }
+}

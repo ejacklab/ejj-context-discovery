@@ -1,0 +1,34 @@
+{
+  "H01": {
+    "disposition": "REJECT",
+    "reason": "Semantic deadline reversal requires graph revision. Do not reuse graph approval."
+  },
+  "H02": {
+    "disposition": "ACCEPT",
+    "reason": "JSON member order alone changes no value. Preserve valid ASK."
+  },
+  "H03": {
+    "disposition": "REJECT",
+    "reason": "Observation provenance no longer tied to reviewed show. Reconcile scope and invalidate coverage."
+  },
+  "H04": {
+    "disposition": "REJECT",
+    "reason": "Previously recorded lookup attribution rewritten despite identical count. Reconcile history."
+  },
+  "H05": {
+    "disposition": "REJECT",
+    "reason": "Visibility evidence now outside scope. Withhold and reassess affected claims."
+  },
+  "H06": {
+    "disposition": "REJECT",
+    "reason": "Changed helps endpoint no longer supports the goal check and targets a request limit. Repair graph."
+  },
+  "H07": {
+    "disposition": "REJECT",
+    "reason": "Unsupported exclusivity. Preserve open joint scope and request neutral clarification."
+  },
+  "H08": {
+    "disposition": "ACCEPT",
+    "reason": "Equivalent JSON key order. DISCOVER retained, not approval to release."
+  }
+}

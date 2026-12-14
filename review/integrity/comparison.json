@@ -1,0 +1,272 @@
+{
+  "known": [
+    {
+      "id": "bad-1",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-2",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-3",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-4",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-5",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-6",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-7",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-8",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-9",
+      "base": "rev1",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-10",
+      "base": "ask",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-11",
+      "base": "ask",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-12",
+      "base": "ask",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-13",
+      "base": "rev3",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-14",
+      "base": "rev3",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-15",
+      "base": "rev3",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "bad-16",
+      "base": "rev3",
+      "old": "shape",
+      "candidate": "shape"
+    },
+    {
+      "id": "other-1",
+      "base": "rev3",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "other-2",
+      "base": "rev1",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "other-3",
+      "base": "rev3",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "other-4",
+      "base": "rev1",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "other-5",
+      "base": "ask",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "other-6",
+      "base": "rev1",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "returns reset",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "operations"
+    },
+    {
+      "id": "lookup history cleared",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "operations"
+    },
+    {
+      "id": "contradictory changed duty",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "provenance"
+    },
+    {
+      "id": "request alone inspected",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "continuity"
+    },
+    {
+      "id": "stale revision",
+      "base": "rev3",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "self-review",
+      "base": "rev3",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "missing source",
+      "base": "rev3",
+      "old": "consistency",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "renamed case",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "provenance"
+    },
+    {
+      "id": "scope removed",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "provenance"
+    },
+    {
+      "id": "no checks on goal",
+      "base": "rev3",
+      "old": "helper",
+      "candidate": "links/helper"
+    }
+  ],
+  "unchanged": [
+    {
+      "id": "rev1",
+      "base": "rev1",
+      "old": "pass",
+      "candidate": "pass"
+    },
+    {
+      "id": "rev2",
+      "base": "rev2",
+      "old": "pass",
+      "candidate": "pass"
+    },
+    {
+      "id": "rev3",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "pass"
+    },
+    {
+      "id": "ask",
+      "base": "ask",
+      "old": "pass",
+      "candidate": "pass"
+    }
+  ],
+  "fresh": [
+    {
+      "id": "H01",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "continuity"
+    },
+    {
+      "id": "H02",
+      "base": "ask",
+      "old": "pass",
+      "candidate": "pass"
+    },
+    {
+      "id": "H03",
+      "base": "rev2",
+      "old": "pass",
+      "candidate": "provenance"
+    },
+    {
+      "id": "H04",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "operations"
+    },
+    {
+      "id": "H05",
+      "base": "rev3",
+      "old": "pass",
+      "candidate": "provenance"
+    },
+    {
+      "id": "H06",
+      "base": "rev3",
+      "old": "helper",
+      "candidate": "links/helper"
+    },
+    {
+      "id": "H07",
+      "base": "ask",
+      "old": "pass",
+      "candidate": "pass"
+    },
+    {
+      "id": "H08",
+      "base": "rev1",
+      "old": "pass",
+      "candidate": "pass"
+    }
+  ]
+}

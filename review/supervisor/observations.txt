@@ -1,0 +1,37 @@
+fingerprints
+docs/design/01-skill-architecture.md: OK
+docs/design/02-information-model.md: OK
+docs/design/03-operating-flow.md: OK
+docs/design/case.schema.json: OK
+docs/design/examples/01-omitted-duty.json: OK
+docs/design/examples/02-reviewed-result.json: OK
+docs/design/examples/03-open-scope.json: OK
+
+validation-and-probes
+EJJ MD, link and ID checks passed for 4 documents and 35 links
+exit-signs graph accepted ['ready'] []
+riverside graph accepted ['runs', 'live'] ['coverage', 'why']
+All three snapshots, schema, field relationships and inline input passed
+Rejected 16 schema violations and 6 cross-record errors
+returns reset schema passed; cross passed True helper returned 0
+lookup history cleared schema passed; cross passed True helper returned 0
+contradictory changed duty schema passed; cross passed True helper returned 0
+request alone inspected schema passed; cross passed True helper returned 0
+stale revision schema passed; cross passed False helper returned 0
+self-review schema passed; cross passed False helper returned 0
+missing source schema passed; cross passed False helper returned 0
+renamed case schema passed; cross passed True helper returned 0
+scope removed schema passed; cross passed True helper returned 0
+no checks on goal schema passed; cross passed True helper returned 1
+
+lexical
+case | first three | added | target | direct hit | expanded hit | scoped results
+T1 ['run', 'siteNotice'] ['deskRule'] deskRule False True ['run', 'siteNotice', 'deskRule']
+T2 ['run', 'roster', 'receipts'] ['packing', 'siteNotice'] deskRule False False ['run', 'roster', 'siteNotice', 'deskRule']
+T3 ['run', 'roster', 'receipts'] ['packing', 'siteNotice'] deskRule False False ['run', 'roster', 'siteNotice', 'deskRule']
+T4 ['run', 'roster', 'receipts'] ['packing', 'siteNotice'] deskRule False False ['run', 'roster', 'siteNotice', 'deskRule']
+T5 ['run', 'siteNotice'] ['deskRule'] deskRule False True ['run', 'siteNotice', 'deskRule']
+T6 ['calendar'] ['handover'] handover False True []
+T7 ['tuesday', 'wednesday'] ['monday'] monday False True []
+T8 ['intake', 'printShop', 'bench'] [] bench True True []
+

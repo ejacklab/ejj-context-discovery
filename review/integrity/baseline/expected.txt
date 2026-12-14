@@ -1,0 +1,11 @@
+Rejected 16 schema violations and 6 cross-record errors
+returns reset schema passed; cross passed True helper returned 0
+lookup history cleared schema passed; cross passed True helper returned 0
+contradictory changed duty schema passed; cross passed True helper returned 0
+request alone inspected schema passed; cross passed True helper returned 0
+stale revision schema passed; cross passed False helper returned 0
+self-review schema passed; cross passed False helper returned 0
+missing source schema passed; cross passed False helper returned 0
+renamed case schema passed; cross passed True helper returned 0
+scope removed schema passed; cross passed True helper returned 0
+no checks on goal schema passed; cross passed True helper returned 1

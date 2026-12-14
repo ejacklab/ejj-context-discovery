@@ -1,0 +1,38 @@
+{
+  "exit": 0,
+  "result": {
+    "decision": "Record candidate acceptance with the minimum checklist primary and detail supporting. Propose nine waves for schema and evidence integrity, from baseline and field rules to independent verification. Preserve frozen artifacts and defer execution.",
+    "premises": [
+      {
+        "proposition": "The user accepted a candidate and requested planning only for this workstream.",
+        "if_false": "Changing the runtime or claiming final approval would exceed scope.",
+        "verdict": "SUPPORTED",
+        "basis": "OBSERVED",
+        "evidence": "The current instruction accepts the information requirements as a candidate, names the primary and supporting sources and asks for tasks and a nine-wave plan.",
+        "limitations": "No approval of a schema or trial outcome is implied."
+      },
+      {
+        "proposition": "The draft, existing fixtures and contract can anchor concrete checks.",
+        "if_false": "The tasks could be tied to obsolete interfaces.",
+        "verdict": "SUPPORTED",
+        "basis": "OBSERVED",
+        "evidence": "Checked the seven original design hashes, frozen requirements including checklist and rev2, and upstream HEAD ae81143. The unchanged helper accepts input and graph separately from coordinator metadata.",
+        "limitations": "No runtime implementation in this repository is assumed."
+      },
+      {
+        "proposition": "Single-snapshot validation leaves review continuity and meaning to other checks.",
+        "if_false": "Focusing on transition tests would lack evidence.",
+        "verdict": "SUPPORTED",
+        "basis": "OBSERVED",
+        "evidence": "review/supervisor/observations.txt reports six changes passed the existing mechanical checks. Reversing the same-ID duty left an inconsistent graph accepted. The earlier W8 exercise showed --revise dropped the stale sheet.",
+        "limitations": "This is a bounded fixture result. It says nothing about real-world error rates or source authenticity."
+      }
+    ],
+    "disposition": "PROCEED"
+  },
+  "candidate": "docs/plans/schema-evidence-integrity.md",
+  "sha256": "3e69729f9c6783a76d433d42caec2dbc309312396c37e492e5a312ce7da24023",
+  "request": "Accept the information requirements as a candidate specification. Keep the minimum checklist as the primary reference and the detailed requirements as supporting guidance. Focus on Schema and evidence integrity now, list all the tasks required, design the 9 waves strategies plan.",
+  "depth": "Fuller because verifying integrity depends on several snapshots, legal transitions and distinct mechanical and semantic checks.",
+  "scope": "Planning handoff only. Gate examines declared premises, not approval or execution of the proposed work."
+}

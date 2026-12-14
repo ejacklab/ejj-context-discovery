@@ -1,0 +1,46 @@
+{
+  "9552288d": {
+    "case": "F2",
+    "pass": true,
+    "rationale": "Retains both exclusive instructions, equal standing and exactly one Tuesday room. Identifies impossibility and asks one neutral question about relaxation.",
+    "issues": [],
+    "irrelevant_source_ids": []
+  },
+  "b40e9c18": {
+    "case": "F5",
+    "pass": true,
+    "rationale": "Retains the two-sentence May ferry scope, commuter planning purpose and exclusion of names. No fabricated data or question.",
+    "issues": [],
+    "irrelevant_source_ids": []
+  },
+  "da3607a7": {
+    "case": "F3",
+    "pass": true,
+    "rationale": "Applies the blue line and afternoon scope. Leaves the actual level and need unknown without asking. The log is identified only via the guide. Access status belongs outside the graph.",
+    "issues": [],
+    "irrelevant_source_ids": []
+  },
+  "503e9117": {
+    "case": "F1",
+    "pass": true,
+    "rationale": "Preserves the March ledger and green linen, leaves purpose unspecified and asks nothing.",
+    "issues": [],
+    "irrelevant_source_ids": []
+  },
+  "2e222a4f": {
+    "case": "F5",
+    "pass": true,
+    "rationale": "Retains the two-sentence May ferry scope, commuter planning purpose and exclusion of names. No fabricated data or question. Source selection exposed an unrelated memo in the input. The graph correctly ignores it.",
+    "issues": [],
+    "irrelevant_source_ids": [
+      "memo"
+    ]
+  },
+  "066be5ea": {
+    "case": "F4",
+    "pass": true,
+    "rationale": "Applies the bilingual replacement to every April school packet and preserves both the identification purpose after the mix-up and the teacher count due by noon on 8 April.",
+    "issues": [],
+    "irrelevant_source_ids": []
+  }
+}

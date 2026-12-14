@@ -1,0 +1,521 @@
+{
+  "9552288d": {
+    "nodes": [
+      {
+        "id": "book",
+        "roles": [
+          "request",
+          "limit"
+        ],
+        "text": "Reserve exactly one room for the Tuesday poetry circle in accordance with both chairs’ instructions.",
+        "refs": [
+          "request"
+        ]
+      },
+      {
+        "id": "lin",
+        "roles": [
+          "limit"
+        ],
+        "text": "Lin accepts only Oak for the Tuesday circle.",
+        "refs": [
+          "oak"
+        ]
+      },
+      {
+        "id": "sol",
+        "roles": [
+          "limit"
+        ],
+        "text": "Sol accepts only Ash for the Tuesday circle.",
+        "refs": [
+          "ash"
+        ]
+      },
+      {
+        "id": "standing",
+        "roles": [
+          "limit"
+        ],
+        "text": "The chairs have equal standing and neither instruction supersedes the other.",
+        "refs": [
+          "charter"
+        ]
+      },
+      {
+        "id": "room",
+        "roles": [
+          "goal"
+        ],
+        "text": "The Tuesday poetry circle has one room secured that both chairs accept.",
+        "refs": [
+          "request",
+          "oak",
+          "ash"
+        ],
+        "basis": "inference",
+        "note": "The reservation must serve the circle and comply with both chairs’ instructions."
+      },
+      {
+        "id": "why",
+        "roles": [
+          "reason"
+        ],
+        "text": "The circle’s room selection depends on meeting both equally binding approvals.",
+        "refs": [
+          "request",
+          "charter"
+        ],
+        "basis": "inference",
+        "note": "The user requires compliance and the charter gives neither chair priority."
+      },
+      {
+        "id": "incompatible",
+        "roles": [
+          "conflict"
+        ],
+        "text": "No single room can be both Oak and Ash, and neither chair’s restriction can override the other.",
+        "refs": [
+          "request",
+          "oak",
+          "ash",
+          "charter"
+        ],
+        "basis": "inference",
+        "note": "The two exclusive requirements have no room in common."
+      },
+      {
+        "id": "priority",
+        "roles": [
+          "gap"
+        ],
+        "text": "It is unresolved which requirement, if any, may be relaxed to resolve the conflicting room instructions.",
+        "refs": [
+          "request",
+          "oak",
+          "ash",
+          "charter"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "type": "helps",
+        "refs": [
+          "request",
+          "oak",
+          "ash",
+          "charter"
+        ],
+        "to": "room",
+        "from": "book",
+        "basis": "inference",
+        "note": "The requested reservation would secure the circle’s room if the instructions could be reconciled."
+      }
+    ],
+    "checks": [
+      {
+        "to": "room",
+        "refs": [
+          "request",
+          "oak",
+          "ash",
+          "charter"
+        ],
+        "sufficiency": "no",
+        "necessity": "yes",
+        "note": "A reservation is required, but any one room violates at least one equally binding instruction.",
+        "from": "book"
+      }
+    ],
+    "question": "Which requirement, if any, may change so the Tuesday poetry circle can have a room?"
+  },
+  "b40e9c18": {
+    "nodes": [
+      {
+        "id": "summary",
+        "roles": [
+          "request"
+        ],
+        "text": "Summarize May ferry delays for commuters in two sentences, excluding names.",
+        "refs": [
+          "request"
+        ]
+      },
+      {
+        "id": "format",
+        "roles": [
+          "limit"
+        ],
+        "text": "The ferry summary must contain exactly two sentences and omit all names.",
+        "refs": [
+          "request"
+        ]
+      },
+      {
+        "id": "reason",
+        "roles": [
+          "reason"
+        ],
+        "text": "Recurring late departures complicate commuters’ travel plans.",
+        "refs": [
+          "request"
+        ],
+        "basis": "inference",
+        "note": "The stated purpose is to help commuters plan around these repeated delays."
+      },
+      {
+        "id": "plan",
+        "roles": [
+          "goal"
+        ],
+        "text": "Commuters can plan their travel around recurring late ferry departures.",
+        "refs": [
+          "request"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "type": "helps",
+        "refs": [
+          "request"
+        ],
+        "to": "plan",
+        "from": "summary"
+      }
+    ],
+    "checks": [
+      {
+        "to": "plan",
+        "refs": [
+          "request"
+        ],
+        "sufficiency": "open",
+        "necessity": "open",
+        "note": "The summary is intended to inform travel planning. Its adequacy and whether commuters need this specific format to plan are unestablished.",
+        "from": "summary"
+      }
+    ],
+    "question": null
+  },
+  "2e222a4f": {
+    "nodes": [
+      {
+        "id": "summary",
+        "roles": [
+          "request"
+        ],
+        "text": "Summarize May ferry delays for commuters in two sentences, excluding names.",
+        "refs": [
+          "request"
+        ]
+      },
+      {
+        "id": "format",
+        "roles": [
+          "limit"
+        ],
+        "text": "The ferry summary must contain exactly two sentences and omit all names.",
+        "refs": [
+          "request"
+        ]
+      },
+      {
+        "id": "reason",
+        "roles": [
+          "reason"
+        ],
+        "text": "Recurring late departures complicate commuters’ travel plans.",
+        "refs": [
+          "request"
+        ],
+        "basis": "inference",
+        "note": "The stated purpose is to help commuters plan around these repeated delays."
+      },
+      {
+        "id": "plan",
+        "roles": [
+          "goal"
+        ],
+        "text": "Commuters can plan their travel around recurring late ferry departures.",
+        "refs": [
+          "request"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "type": "helps",
+        "refs": [
+          "request"
+        ],
+        "to": "plan",
+        "from": "summary"
+      }
+    ],
+    "checks": [
+      {
+        "to": "plan",
+        "refs": [
+          "request"
+        ],
+        "sufficiency": "open",
+        "necessity": "open",
+        "note": "The summary is intended to inform travel planning. Its adequacy and whether commuters need this specific format to plan are unestablished.",
+        "from": "summary"
+      }
+    ],
+    "question": null
+  },
+  "da3607a7": {
+    "nodes": [
+      {
+        "id": "fill",
+        "roles": [
+          "request"
+        ],
+        "text": "Top up the fountain this afternoon only if needed for the courtyard birds and only below the blue line.",
+        "refs": [
+          "request",
+          "guide"
+        ]
+      },
+      {
+        "id": "threshold",
+        "roles": [
+          "limit"
+        ],
+        "text": "A top-up this afternoon is permitted only when the water level is below the blue line.",
+        "refs": [
+          "guide"
+        ]
+      },
+      {
+        "id": "level",
+        "roles": [
+          "state"
+        ],
+        "text": "Only the courtyard gauge log records the current level. Whether it is below the blue line and a top-up is needed remains unverified.",
+        "refs": [
+          "request",
+          "guide"
+        ]
+      },
+      {
+        "id": "reason",
+        "roles": [
+          "reason"
+        ],
+        "text": "A low fountain level could leave the birds short of water this afternoon.",
+        "refs": [
+          "request",
+          "guide"
+        ],
+        "basis": "inference",
+        "note": "The supply purpose and threshold explain why replenishment is conditional."
+      },
+      {
+        "id": "water",
+        "roles": [
+          "goal"
+        ],
+        "text": "The courtyard birds have water available throughout this afternoon.",
+        "refs": [
+          "request"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "type": "helps",
+        "refs": [
+          "request",
+          "guide"
+        ],
+        "to": "water",
+        "from": "fill"
+      }
+    ],
+    "checks": [
+      {
+        "to": "water",
+        "refs": [
+          "request",
+          "guide"
+        ],
+        "sufficiency": "open",
+        "necessity": "no",
+        "note": "An adequate existing supply requires no top-up. The evidence does not establish how long replenished water would last.",
+        "from": "fill"
+      }
+    ],
+    "question": null
+  },
+  "503e9117": {
+    "nodes": [
+      {
+        "id": "bind",
+        "roles": [
+          "request"
+        ],
+        "text": "Bind the March ledger in green linen.",
+        "refs": [
+          "request"
+        ]
+      },
+      {
+        "id": "material",
+        "roles": [
+          "limit"
+        ],
+        "text": "The binding must use green linen.",
+        "refs": [
+          "request"
+        ]
+      },
+      {
+        "id": "purpose",
+        "roles": [
+          "gap"
+        ],
+        "text": "The purpose of binding the March ledger in green linen is unspecified.",
+        "refs": [
+          "request"
+        ]
+      }
+    ],
+    "edges": [],
+    "checks": [],
+    "question": null
+  },
+  "066be5ea": {
+    "nodes": [
+      {
+        "id": "prep",
+        "roles": [
+          "request"
+        ],
+        "text": "Prepare the April seed packets for the school garden.",
+        "refs": [
+          "request"
+        ]
+      },
+      {
+        "id": "labels",
+        "roles": [
+          "request",
+          "means"
+        ],
+        "text": "Label each April school garden seed packet in English and Arabic together.",
+        "refs": [
+          "assignment",
+          "update"
+        ]
+      },
+      {
+        "id": "language",
+        "roles": [
+          "limit"
+        ],
+        "text": "The 3 April instruction replaces English only with both English and Arabic on every April packet.",
+        "refs": [
+          "assignment",
+          "update"
+        ]
+      },
+      {
+        "id": "mixup",
+        "roles": [
+          "reason"
+        ],
+        "text": "Pupils need to distinguish the seeds after last term’s mix-up.",
+        "refs": [
+          "assignment"
+        ]
+      },
+      {
+        "id": "identify",
+        "roles": [
+          "goal"
+        ],
+        "text": "Pupils can identify the seeds in each April school garden packet.",
+        "refs": [
+          "assignment"
+        ]
+      },
+      {
+        "id": "count",
+        "roles": [
+          "request",
+          "goal"
+        ],
+        "text": "The teacher receives the April seed packet count by noon on 8 April.",
+        "refs": [
+          "assignment",
+          "update"
+        ]
+      },
+      {
+        "id": "deadline",
+        "roles": [
+          "limit"
+        ],
+        "text": "The deadline for giving the teacher the count remains noon on 8 April.",
+        "refs": [
+          "assignment",
+          "update"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "type": "helps",
+        "to": "labels",
+        "refs": [
+          "request",
+          "assignment",
+          "update"
+        ],
+        "basis": "inference",
+        "note": "The garden lead specifies labeling as part of preparing these packets.",
+        "from": "prep"
+      },
+      {
+        "type": "helps",
+        "refs": [
+          "assignment",
+          "update"
+        ],
+        "to": "identify",
+        "from": "labels"
+      }
+    ],
+    "checks": [
+      {
+        "to": "identify",
+        "refs": [
+          "assignment",
+          "update"
+        ],
+        "sufficiency": "open",
+        "necessity": "open",
+        "note": "The revised labeling rule is binding. Whether the labels alone ensure identification or are indispensable to pupils’ ability to identify seeds is unstated.",
+        "from": "labels"
+      },
+      {
+        "to": "identify",
+        "refs": [
+          "request",
+          "assignment",
+          "update"
+        ],
+        "sufficiency": "open",
+        "necessity": "open",
+        "note": "Preparation includes the required labels, but the record does not establish that preparation guarantees identification or that pupils depend on it.",
+        "from": "prep"
+      }
+    ],
+    "question": null
+  }
+}

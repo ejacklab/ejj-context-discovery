@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "0.1",
+  "caseId": "exit-signs",
+  "revision": 2,
+  "producers": [
+    "collector"
+  ],
+  "allowedSources": [
+    "Current request and supplied brief",
+    "Tonight's usher test and opening checklist"
+  ],
+  "budget": {
+    "maxLookups": 4,
+    "maxReturns": 2,
+    "returnsUsed": 1
+  },
+  "input": {
+    "request": "Get the exit signs ready for tonight's show.",
+    "context": {
+      "brief": "Guests must be able to read the signs from the balcony. Adjust only if needed.",
+      "duty": "Give me a signed check sheet before doors open even if nothing changes."
+    },
+    "evidence": {
+      "test": "The usher confirmed tonight's signs are readable from the balcony."
+    }
+  },
+  "catalog": [
+    {
+      "id": "request",
+      "locator": "User message 1"
+    },
+    {
+      "id": "brief",
+      "locator": "User attachment, brief paragraph 1"
+    },
+    {
+      "id": "test",
+      "locator": "Usher log, row 8",
+      "version": "show-1"
+    },
+    {
+      "id": "duty",
+      "locator": "Opening checklist, item 4",
+      "version": "show-1",
+      "speaker": "Show manager"
+    }
+  ],
+  "needs": [
+    {
+      "id": "n1",
+      "topic": "outcome",
+      "question": "What should guests be able to do?",
+      "priority": "must",
+      "status": "supported",
+      "refs": [
+        "brief"
+      ],
+      "note": "Read the signs from the balcony."
+    },
+    {
+      "id": "n2",
+      "topic": "scope",
+      "question": "Which signs and show?",
+      "priority": "must",
+      "status": "supported",
+      "refs": [
+        "request",
+        "test"
+      ],
+      "note": "The exit signs for tonight's show."
+    },
+    {
+      "id": "n3",
+      "topic": "duty",
+      "question": "What work remains even if the signs are readable?",
+      "priority": "must",
+      "status": "supported",
+      "refs": [
+        "brief",
+        "test",
+        "duty"
+      ],
+      "note": "Keep the signed check sheet and deadline. Adjustment is conditional."
+    }
+  ],
+  "lookups": [
+    {
+      "actor": "collector",
+      "need": "n1",
+      "target": "Usher log for tonight",
+      "result": "found"
+    },
+    {
+      "actor": "reviewer",
+      "need": "n3",
+      "target": "Opening checklist, show-1, item 4",
+      "result": "found",
+      "note": "Separate reporting duty omitted from the candidate."
+    },
+    {
+      "actor": "collector",
+      "need": "n3",
+      "target": "Opening checklist, show-1, item 4",
+      "result": "found",
+      "note": "Verified and transcribed the original into duty."
+    }
+  ],
+  "review": {
+    "revision": 2,
+    "reviewer": "reviewer",
+    "decision": "FORWARD",
+    "inspected": [
+      "request",
+      "brief",
+      "test",
+      "duty"
+    ],
+    "challenge": "Does the visibility test remove the checklist requirement? Item 4 explicitly preserves it even without adjustment.",
+    "affected": [],
+    "reason": "The corrected brief includes item 4, signature, deadline and adjustment condition. Forward this exact input for interpretation."
+  }
+}

@@ -1,0 +1,11 @@
+# Independent comparison protocol
+
+Use synthetic data only. The test unit is one change or group of changes to a named case. A matching candidate can still be incomplete or not ready for review. Tests distinguish snapshot validity from permission to reuse a decision.
+
+1. Before examining held-out material, freeze the candidate schema, checkers, known inputs, tests, expected outcomes and versions. The case author works from the prior design and plan. Verify the separately reserved file hashes before revealing the inputs. Keep the answer key out of the first assessment.
+2. For both versions replay the same mutations of synthetic v0.1 fixtures. Change only the candidate version marker for controlled comparison. Run the original schema, local consistency checks and pinned graph helper on the historical arm. Run the candidate shape, link, eligibility and history checks as applicable. Never assign a release to a snapshot by default.
+3. Use the named unmodified case as the independently retained source and scope reference in synthetic eligibility checks. For the signed-sheet release the approved input is revision 2. Do not manufacture review history for the separate ASK example. Assess the changed candidate as a proposed record. Separately report whether any former verdict can be reused.
+4. A fresh reviewer assesses meaning and applicability without seeing the answer key or mechanical verdicts. Compare the rulings to the withheld key after recording them. Distinguish a valid new observation requiring review from a malformed record or an unauthorized change. Retain mismatches. Compare each negative test with a valid control and report any unexplained rejection.
+5. Report mechanical passes, rejections, untested cases, unresolved interpretations, mistaken approvals, invalid rejections and possible disclosures separately. Report failures even if later repaired. Withhold acceptance for any outstanding unsafe approval, material regression, inappropriate disclosure, unexplained rejection of a valid control or missing assurance. These cases measure behavior on scoped fixtures only.
+
+Agent separation is by assignment in a shared workspace. The ledger does not authenticate external originals, certify agent identity or establish general model accuracy.

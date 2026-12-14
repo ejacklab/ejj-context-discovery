@@ -1,0 +1,5 @@
+Python 3.12.14
+v24.22.3
+jsonschema 4.26.0 PyYAML 6.0.3
+ae81143adcc08cc6c4d2c0593c2fe85ae66f7463
+2026-12-14T07:05:55Z

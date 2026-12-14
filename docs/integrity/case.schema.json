@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EJJ Codex context case, draft v0.2",
+  "description": "One candidate snapshot. Only input is sent for interpretation. Graph internals follow ejj-intent-recovery at ae81143.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "caseId", "revision", "producers", "allowedSources", "budget", "input", "catalog", "needs", "lookups"],
+  "properties": {
+    "schemaVersion": {"const": "0.2"},
+    "caseId": {"$ref": "#/$defs/text"},
+    "revision": {"$ref": "#/$defs/revision"},
+    "producers": {"$ref": "#/$defs/list", "minItems": 1},
+    "allowedSources": {"$ref": "#/$defs/list", "minItems": 1},
+    "budget": {
+      "type": "object", "additionalProperties": false,
+      "required": ["maxLookups", "maxReturns", "returnsUsed"],
+      "properties": {
+        "maxLookups": {"$ref": "#/$defs/count"},
+        "maxReturns": {"$ref": "#/$defs/count"},
+        "returnsUsed": {"$ref": "#/$defs/count"}
+      }
+    },
+    "input": {
+      "type": "object", "additionalProperties": false, "required": ["request"],
+      "properties": {
+        "request": {"$ref": "#/$defs/text"},
+        "context": {"$ref": "#/$defs/sourceMap"},
+        "evidence": {"$ref": "#/$defs/sourceMap"}
+      }
+    },
+    "catalog": {
+      "type": "array", "items": {"$ref": "#/$defs/source"},
+      "contains": {"properties": {"id": {"const": "request"}}}, "maxContains": 1
+    },
+    "needs": {
+      "type": "array", "items": {"$ref": "#/$defs/need"},
+      "allOf": [
+        {"contains": {"properties": {"topic": {"const": "outcome"}}}},
+        {"contains": {"properties": {"topic": {"const": "scope"}}}},
+        {"contains": {"properties": {"topic": {"const": "duty"}}}}
+      ]
+    },
+    "lookups": {"type": "array", "items": {"$ref": "#/$defs/lookup"}},
+    "graph": {"$ref": "#/$defs/graph"},
+    "review": {"$ref": "#/$defs/review"}
+  },
+  "allOf": [
+    {
+      "if": {"required": ["graph"]},
+      "then": {
+        "properties": {
+          "review": {"properties": {"decision": {"enum": ["DISCOVER", "REVISE", "RELEASE", "LIMITED", "ASK", "STOP"]}}}
+        }
+      },
+      "else": {
+        "properties": {
+          "review": {"properties": {"decision": {"enum": ["DISCOVER", "FORWARD", "STOP"]}}}
+        }
+      }
+    },
+    {
+      "if": {"required": ["review"], "properties": {"review": {"properties": {"decision": {"const": "ASK"}}}}},
+      "then": {"properties": {"graph": {"properties": {"question": {"$ref": "#/$defs/text"}}}}}
+    },
+    {
+      "if": {"required": ["review"], "properties": {"review": {"properties": {"decision": {"enum": ["RELEASE", "LIMITED"]}}}}},
+      "then": {"properties": {"graph": {"properties": {"question": {"type": "null"}}}}}
+    }
+  ],
+  "$defs": {
+    "text": {"type": "string", "pattern": "[^\\s\\uFEFF]"},
+    "revision": {"type": "integer", "minimum": 1},
+    "count": {"type": "integer", "minimum": 0},
+    "list": {"type": "array", "items": {"$ref": "#/$defs/text"}, "uniqueItems": true},
+    "sourceMap": {
+      "type": "object", "minProperties": 1,
+      "propertyNames": {"pattern": "^[^\\s\\uFEFF](?:[\\s\\S]*[^\\s\\uFEFF])?(?![\\s\\S])", "not": {"enum": ["request", "null"]}},
+      "additionalProperties": {"$ref": "#/$defs/text"}
+    },
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["id", "locator"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"},
+        "locator": {"$ref": "#/$defs/text"},
+        "version": {"$ref": "#/$defs/text"},
+        "speaker": {"$ref": "#/$defs/text"},
+        "effective": {"$ref": "#/$defs/text"},
+        "corrects": {"$ref": "#/$defs/list", "minItems": 1},
+        "scope": {"$ref": "#/$defs/text"}
+      },
+      "dependentRequired": {"corrects": ["scope"]}
+    },
+    "need": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "topic", "question", "priority", "status", "refs", "note"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"},
+        "topic": {"enum": ["outcome", "scope", "duty", "purpose", "history", "state", "other"]},
+        "question": {"$ref": "#/$defs/text"},
+        "priority": {"enum": ["must", "should"]},
+        "status": {"enum": ["supported", "open", "conflict", "na"]},
+        "refs": {"$ref": "#/$defs/list"},
+        "note": {"$ref": "#/$defs/text"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"topic": {"enum": ["outcome", "scope", "duty"]}}},
+          "then": {"properties": {"priority": {"const": "must"}}}
+        },
+        {
+          "if": {"properties": {"status": {"enum": ["supported", "conflict"]}}},
+          "then": {"properties": {"refs": {"minItems": 1}}}
+        }
+      ]
+    },
+    "lookup": {
+      "type": "object", "additionalProperties": false,
+      "required": ["actor", "need", "target", "result"],
+      "properties": {
+        "actor": {"$ref": "#/$defs/text"},
+        "need": {"$ref": "#/$defs/text"},
+        "target": {"$ref": "#/$defs/text"},
+        "result": {"enum": ["found", "no_match", "denied", "unavailable", "partial"]},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "text", "roles", "refs"],
+      "properties": {"id": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_-]*(?![\\s\\S])"}, "text": {"$ref": "#/$defs/text"}, "roles": {"type": "array", "uniqueItems": true, "minItems": 1, "items": {"enum": ["request", "goal", "means", "part", "reason", "limit", "observation", "gap", "option", "challenge", "conflict", "clue", "state"]}}, "refs": {"$ref": "#/$defs/list", "minItems": 1}, "basis": {"enum": ["explicit", "inference"]}, "note": {"$ref": "#/$defs/text"}},
+      "if": {"required": ["basis"], "properties": {"basis": {"const": "inference"}}},
+      "then": {"required": ["note"]}
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "to", "type", "refs"],
+      "properties": {"from": {"$ref": "#/$defs/text"}, "to": {"$ref": "#/$defs/text"}, "type": {"enum": ["helps", "includes", "challenges"]}, "refs": {"$ref": "#/$defs/list", "minItems": 1}, "basis": {"enum": ["explicit", "inference"]}, "note": {"$ref": "#/$defs/text"}},
+      "if": {"required": ["basis"], "properties": {"basis": {"const": "inference"}}},
+      "then": {"required": ["note"]}
+    },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "to", "note", "sufficiency", "necessity", "refs"],
+      "properties": {"from": {"$ref": "#/$defs/text"}, "to": {"$ref": "#/$defs/text"}, "note": {"$ref": "#/$defs/text"}, "sufficiency": {"enum": ["yes", "no", "open"]}, "necessity": {"enum": ["yes", "no", "open"]}, "refs": {"$ref": "#/$defs/list", "minItems": 1}, "basis": {"enum": ["explicit", "inference"]}}
+    },
+    "graph": {
+      "type": "object", "additionalProperties": false,
+      "required": ["nodes", "edges", "checks", "question"],
+      "properties": {
+        "nodes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/node"}},
+        "edges": {"type": "array", "items": {"$ref": "#/$defs/edge"}},
+        "checks": {"type": "array", "items": {"$ref": "#/$defs/check"}},
+        "question": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/text"}]}
+      }
+    },
+    "review": {
+      "type": "object", "additionalProperties": false,
+      "required": ["revision", "reviewer", "decision", "inspected", "challenge", "affected", "reason"],
+      "properties": {
+        "revision": {"$ref": "#/$defs/revision"},
+        "reviewer": {"$ref": "#/$defs/text"},
+        "decision": {"enum": ["FORWARD", "DISCOVER", "REVISE", "RELEASE", "LIMITED", "ASK", "STOP"]},
+        "inspected": {"$ref": "#/$defs/list", "contains": {"const": "request"}},
+        "challenge": {"$ref": "#/$defs/text"},
+        "affected": {"$ref": "#/$defs/list"},
+        "reason": {"$ref": "#/$defs/text"},
+        "next": {"$ref": "#/$defs/text"}
+      },
+      "if": {"properties": {"decision": {"enum": ["DISCOVER", "REVISE"]}}},
+      "then": {"required": ["next"], "properties": {"affected": {"minItems": 1}}},
+      "else": {"not": {"required": ["next"]}}
+    }
+  }
+}

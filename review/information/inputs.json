@@ -1,0 +1,35 @@
+{
+  "9552288d": {
+    "request": "Reserve exactly one room for the Tuesday poetry circle according to the joint chairs’ instructions.",
+    "context": {
+      "oak": "Co-chair Lin, Tuesday circle: only Oak is acceptable.",
+      "ash": "Co-chair Sol, Tuesday circle: only Ash is acceptable.",
+      "charter": "Both chairs have equal standing. Neither instruction supersedes the other."
+    }
+  },
+  "b40e9c18": {
+    "request": "Summarize the May ferry delays in two sentences for commuters so they can plan around recurring late departures. Exclude names."
+  },
+  "da3607a7": {
+    "request": "Top up the fountain only if needed to keep the courtyard birds supplied with water this afternoon.",
+    "context": {
+      "guide": "For this afternoon, top up only below the blue line. The current level is recorded solely in the courtyard gauge log."
+    }
+  },
+  "503e9117": {
+    "request": "Bind the March ledger in green linen."
+  },
+  "2e222a4f": {
+    "request": "Summarize the May ferry delays in two sentences for commuters so they can plan around recurring late departures. Exclude names.",
+    "context": {
+      "memo": "May freight train delays: include the dispatcher name in the internal rail report."
+    }
+  },
+  "066be5ea": {
+    "request": "Prepare the April seed packets for the school garden.",
+    "context": {
+      "assignment": "Garden lead, 1 April: label each April packet in English only so pupils can identify seeds after last term’s mix-up. Give the teacher a packet count by noon on 8 April.",
+      "update": "Garden lead, 3 April: replace the English-only rule for these April packets with English and Arabic together. The count deadline stands."
+    }
+  }
+}

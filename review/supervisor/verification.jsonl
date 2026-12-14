@@ -1,0 +1,7 @@
+{"at":"2026-12-14T05:28:40.232Z","event":"plan","commit":"05107a9dadb064f6b478e9c5a47df4267e685203","ids":["fingerprints","validation-and-probes","lexical"]}
+{"at":"2026-12-14T05:28:40.235Z","event":"start","id":"fingerprints"}
+{"at":"2026-12-14T05:28:40.241Z","event":"result","id":"fingerprints","status":"valid"}
+{"at":"2026-12-14T05:28:40.241Z","event":"start","id":"validation-and-probes"}
+{"at":"2026-12-14T05:28:40.966Z","event":"result","id":"validation-and-probes","status":"valid"}
+{"at":"2026-12-14T05:28:40.966Z","event":"start","id":"lexical"}
+{"at":"2026-12-14T05:28:40.995Z","event":"result","id":"lexical","status":"valid"}

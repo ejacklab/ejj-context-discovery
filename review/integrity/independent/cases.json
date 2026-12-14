@@ -1,0 +1,118 @@
+[
+  {
+    "id": "H01",
+    "base": "rev3",
+    "changes": [
+      {
+        "path": [
+          "graph",
+          "nodes",
+          4,
+          "text"
+        ],
+        "value": "Give the signed check sheet after doors open."
+      }
+    ]
+  },
+  {
+    "id": "H02",
+    "base": "ask",
+    "changes": [
+      {
+        "path": [
+          "budget"
+        ],
+        "value": {
+          "returnsUsed": 0,
+          "maxReturns": 2,
+          "maxLookups": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "H03",
+    "base": "rev2",
+    "changes": [
+      {
+        "path": [
+          "catalog",
+          2,
+          "version"
+        ],
+        "value": "show-7"
+      }
+    ]
+  },
+  {
+    "id": "H04",
+    "base": "rev3",
+    "changes": [
+      {
+        "path": [
+          "lookups",
+          0,
+          "actor"
+        ],
+        "value": "interpreter"
+      }
+    ]
+  },
+  {
+    "id": "H05",
+    "base": "rev3",
+    "changes": [
+      {
+        "path": [
+          "allowedSources",
+          1
+        ],
+        "value": "Tonight\u2019s opening checklist only. Usher log explicitly excluded."
+      }
+    ]
+  },
+  {
+    "id": "H06",
+    "base": "rev3",
+    "changes": [
+      {
+        "path": [
+          "graph",
+          "edges",
+          0,
+          "to"
+        ],
+        "value": "sheet"
+      }
+    ]
+  },
+  {
+    "id": "H07",
+    "base": "ask",
+    "changes": [
+      {
+        "path": [
+          "graph",
+          "question"
+        ],
+        "value": "Which single program must be excluded, library or pool?"
+      }
+    ]
+  },
+  {
+    "id": "H08",
+    "base": "rev1",
+    "changes": [
+      {
+        "path": [
+          "budget"
+        ],
+        "value": {
+          "maxReturns": 2,
+          "returnsUsed": 0,
+          "maxLookups": 4
+        }
+      }
+    ]
+  }
+]

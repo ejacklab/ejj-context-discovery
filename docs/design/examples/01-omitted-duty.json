@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "0.1",
+  "caseId": "exit-signs",
+  "revision": 1,
+  "producers": ["collector"],
+  "allowedSources": ["Current request and supplied brief", "Tonight's usher test and opening checklist"],
+  "budget": {"maxLookups": 4, "maxReturns": 2, "returnsUsed": 0},
+  "input": {
+    "request": "Get the exit signs ready for tonight's show.",
+    "context": {
+      "brief": "Guests must be able to read the signs from the balcony. Adjust only if needed."
+    },
+    "evidence": {
+      "test": "The usher confirmed tonight's signs are readable from the balcony."
+    }
+  },
+  "catalog": [
+    {"id": "request", "locator": "User message 1"},
+    {"id": "brief", "locator": "User attachment, brief paragraph 1"},
+    {"id": "test", "locator": "Usher log, row 8", "version": "show-1"}
+  ],
+  "needs": [
+    {"id": "n1", "topic": "outcome", "question": "What should guests be able to do?", "priority": "must", "status": "supported", "refs": ["brief"], "note": "Read the signs from the balcony."},
+    {"id": "n2", "topic": "scope", "question": "Which signs and show?", "priority": "must", "status": "supported", "refs": ["request", "test"], "note": "The exit signs for tonight's show."},
+    {"id": "n3", "topic": "duty", "question": "What work remains even if the signs are readable?", "priority": "must", "status": "open", "refs": ["brief", "test"], "note": "The test settles adjustment only. Opening duties have not been checked."}
+  ],
+  "lookups": [
+    {"actor": "collector", "need": "n1", "target": "Usher log for tonight", "result": "found"},
+    {"actor": "reviewer", "need": "n3", "target": "Opening checklist, show-1, item 4", "result": "found", "note": "Separate reporting duty omitted from the candidate."}
+  ],
+  "review": {
+    "revision": 1,
+    "reviewer": "reviewer",
+    "decision": "DISCOVER",
+    "inspected": ["request", "brief", "test"],
+    "challenge": "Does a passed visibility test discharge every opening duty? Item 4 requires a separate deliverable.",
+    "affected": ["n3"],
+    "reason": "The candidate omits the reporting instruction in the permitted checklist.",
+    "next": "Read item 4 for this show and include its exact reporting condition and deadline."
+  }
+}
