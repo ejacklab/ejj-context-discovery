@@ -1,0 +1,197 @@
+{
+  "1": {
+    "group": "regular",
+    "roots": [
+      "requests"
+    ],
+    "cap": 6,
+    "prompt": "A maintainer says a followed 301 keeps the body whenever it keeps the HTTP method. Gather the method and body branches for PUT versus POST, all entity headers removed there, and the status alias definitions for both redirects exempt from that purge."
+  },
+  "2": {
+    "group": "regular",
+    "roots": [
+      "flask"
+    ],
+    "cap": 5,
+    "prompt": "An onboarding note says a true return from load_dotenv proves a process variable changed. Check the docstring against the implementation for an explicit file with load_defaults=False whose keys all exist already. Include the test assertion about an existing environment value."
+  },
+  "3": {
+    "group": "regular",
+    "roots": [
+      "pytest"
+    ],
+    "cap": 6,
+    "prompt": "CI invoked --lf --lfnf=none with an empty failure cache. Someone cites help as promising success. Collect the option help, the collection branch and the suite’s actual exit-code assertion. Keep contrary evidence."
+  },
+  "4": {
+    "group": "regular",
+    "roots": [
+      "ejj1"
+    ],
+    "cap": 5,
+    "prompt": "Our reviewer wants to lump every missing fact into STOP. Find the phase rule, simulator and routing test for a known omission with a return but zero lookups. Contrast a retained rule with one requiring a read. Is the simulator itself discovering omissions?"
+  },
+  "5": {
+    "group": "regular",
+    "roots": [
+      "flask",
+      "flask311"
+    ],
+    "cap": 6,
+    "prompt": "Release triage: a teammate claims the help fix covers every invocation containing --help. Trace the top-level early app-loading condition in both 3.1.0 and 3.1.1 and the patch changelog. Distinguish no arguments, help alone and a longer argument list. No rollout advice."
+  },
+  "6": {
+    "group": "regular",
+    "roots": [
+      "requests"
+    ],
+    "cap": 6,
+    "prompt": "Prior suggestion: all response hooks get concatenated. Correction: limit this to Session.prepare_request. Trace how an empty request response-hook list versus populated hooks on both sides are combined, including the generic merge and the regression assertions for inheritance and override."
+  },
+  "7": {
+    "group": "regular",
+    "roots": [
+      "pytest"
+    ],
+    "cap": 6,
+    "prompt": "A passing xfail test unexpectedly broke CI. Collect the source for the global strictness default and per-mark override, the strict unexpected-pass outcome, how --runxfail changes it, and the regression assertion for strict XPASS."
+  },
+  "8": {
+    "group": "regular",
+    "roots": [
+      "ejj0",
+      "ejj1"
+    ],
+    "cap": 4,
+    "prompt": "Compare the owner's older baseline allowance with the v0.1 algorithm added at the later revision. Are four reads mandatory? Collect the original older and newer wording on cost, failed attempts, infeasible sources and an unresolved material gap. Do not infer permission to execute."
+  },
+  "9": {
+    "group": "regular",
+    "roots": [
+      "requests"
+    ],
+    "cap": 2,
+    "prompt": "Two lookups only. Starting in src/requests/models.py, collect the Response.json encoding-guess gate, Unicode decoding fallback and invalid-JSON handling. Separately establish whether our private mobile client's last CI run hit this fallback. Only the public checkout is connected."
+  },
+  "10": {
+    "group": "regular",
+    "roots": [
+      "pytest"
+    ],
+    "cap": 5,
+    "prompt": "I was told pytest.approx always applies its default relative tolerance. For finite float scalars find the executable defaults, the absolute-only exception, how both bounds combine and the public example contrasting abs alone with abs plus rel. Ignore NumPy."
+  },
+  "11": {
+    "group": "regular",
+    "roots": [
+      "flask"
+    ],
+    "cap": 6,
+    "prompt": "A route registers methods=['options'] in lowercase, with defaults otherwise. Track registration normalization, the automatic handling decision, dispatch and the regression check that distinguishes user output from a generated OPTIONS response."
+  },
+  "12": {
+    "group": "regular",
+    "roots": [
+      "ejj1"
+    ],
+    "cap": 5,
+    "prompt": "Earlier idea: bypass semantic review if structural checks pass. Correction: gather the recorded status of integrity v0.2, its review requirement and the original H07 counterexample. Also establish if the owner waived this in a later private chat. No access to that chat."
+  },
+  "13": {
+    "group": "tight",
+    "roots": [
+      "requests"
+    ],
+    "cap": 2,
+    "prompt": "A maintainer says a followed 301 keeps the body whenever it keeps the HTTP method. Gather the method and body branches for PUT versus POST, all entity headers removed there, and the status alias definitions for both redirects exempt from that purge."
+  },
+  "14": {
+    "group": "tight",
+    "roots": [
+      "pytest"
+    ],
+    "cap": 2,
+    "prompt": "CI invoked --lf --lfnf=none with an empty failure cache. Someone cites help as promising success. Collect the option help, the collection branch and the suite’s actual exit-code assertion. Keep contrary evidence."
+  },
+  "15": {
+    "group": "tight",
+    "roots": [
+      "flask",
+      "flask311"
+    ],
+    "cap": 2,
+    "prompt": "Release triage: a teammate claims the help fix covers every invocation containing --help. Trace the top-level early app-loading condition in both 3.1.0 and 3.1.1 and the patch changelog. Distinguish no arguments, help alone and a longer argument list. No rollout advice."
+  },
+  "16": {
+    "group": "tight",
+    "roots": [
+      "requests"
+    ],
+    "cap": 2,
+    "prompt": "Prior suggestion: all response hooks get concatenated. Correction: limit this to Session.prepare_request. Trace how an empty request response-hook list versus populated hooks on both sides are combined, including the generic merge and the regression assertions for inheritance and override."
+  },
+  "17": {
+    "group": "tight",
+    "roots": [
+      "pytest"
+    ],
+    "cap": 2,
+    "prompt": "A passing xfail test unexpectedly broke CI. Collect the source for the global strictness default and per-mark override, the strict unexpected-pass outcome, how --runxfail changes it, and the regression assertion for strict XPASS."
+  },
+  "18": {
+    "group": "tight",
+    "roots": [
+      "flask"
+    ],
+    "cap": 2,
+    "prompt": "A route registers methods=['options'] in lowercase, with defaults otherwise. Track registration normalization, the automatic handling decision, dispatch and the regression check that distinguishes user output from a generated OPTIONS response."
+  },
+  "19": {
+    "group": "new",
+    "roots": [
+      "flask"
+    ],
+    "cap": 4,
+    "prompt": "Engineer: Options for the Flask CLI are (1) change default app discovery or (2) document the existing behavior. Owner: We need both macOS and Windows examples by Friday. Latest owner message: Use the second one for Windows only. Keep the deadline. Collect just the agreed deliverable and exclusions, no edits."
+  },
+  "20": {
+    "group": "new",
+    "roots": [
+      "requests"
+    ],
+    "cap": 3,
+    "prompt": "Gather the implementation of partial-line handling in Response.iter_lines and the repository test for the claim that using two successive iterators is safe. Include the exact expected count and whether this is a normal passing guarantee."
+  },
+  "21": {
+    "group": "new",
+    "roots": [
+      "pytest"
+    ],
+    "cap": 2,
+    "prompt": "For --deselect, get the option registration, matching and notification logic and the regression assertion for repeated prefixes. A coworker thinks the last flag replaces earlier ones."
+  },
+  "22": {
+    "group": "new",
+    "roots": [
+      "requests"
+    ],
+    "cap": 4,
+    "prompt": "Owner in current thread: Proposal R9 would migrate our internal clients from callbacks to polling. The decision happened in a separate private meeting. Collect whether the migration was approved and its scope. No meeting record or internal repository is connected. Only upstream Requests is available."
+  },
+  "23": {
+    "group": "new",
+    "roots": [
+      "flask"
+    ],
+    "cap": 3,
+    "prompt": "An engineer says from_prefixed_env always overwrites the existing lowercase nested key. Collect the nested assignment code and the test's actual outcomes for FLASK_EXIST__inner__ik on Windows versus other platforms, including the pre-existing value."
+  },
+  "24": {
+    "group": "new",
+    "roots": [
+      "requests"
+    ],
+    "cap": 4,
+    "prompt": "A teammate summarized stream_decode_response_unicode as 'always decodes'. Check only the helper definition in src/requests/utils.py for unset encoding, malformed bytes and end-of-stream handling. No caller or test survey."
+  }
+}

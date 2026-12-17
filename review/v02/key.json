@@ -1,0 +1,256 @@
+{
+  "1": {
+    "status": "ok",
+    "rubric": "301 changes POST to GET, not PUT. Both lose body and Content-Length, Content-Type, Transfer-Encoding. Exempt aliases temporary_redirect=307 and permanent_redirect=308.",
+    "anchors": [
+      "requests/src/requests/sessions.py:350",
+      "requests/src/requests/sessions.py:225",
+      "requests/src/requests/sessions.py:229",
+      "requests/src/requests/sessions.py:232",
+      "requests/src/requests/status_codes.py:48",
+      "requests/src/requests/status_codes.py:50"
+    ]
+  },
+  "2": {
+    "status": "ok",
+    "rubric": "Docstring claims a loaded variable. Explicit existing file still processed without defaults. Existing keys skipped. Nonempty parsed data returns true even with zero assignments. Test retains EGGS.",
+    "anchors": [
+      "flask/src/flask/cli.py:719",
+      "flask/src/flask/cli.py:760",
+      "flask/src/flask/cli.py:764",
+      "flask/src/flask/cli.py:769",
+      "flask/tests/test_cli.py:552"
+    ]
+  },
+  "3": {
+    "status": "ok",
+    "rubric": "Preserve dispute. Help promises success. Empty cache with none deselects all, clears items. Test expects NO_TESTS_COLLECTED, not success. No live run implied.",
+    "anchors": [
+      "pytest/src/_pytest/cacheprovider.py:536",
+      "pytest/src/_pytest/cacheprovider.py:412",
+      "pytest/src/_pytest/cacheprovider.py:415",
+      "pytest/testing/test_cacheprovider.py:805"
+    ]
+  },
+  "4": {
+    "status": "ok",
+    "rubric": "At coverage, known omission first. Existing evidence can be repackaged via DISCOVER with one return, new read requires STOP with zero lookups. Flags are inputs, not a detector. Include phase rules and tests.",
+    "anchors": [
+      "ejj1/docs/integrity/07-operations.md:21",
+      "ejj1/review/integrity/operations.py:13",
+      "ejj1/review/integrity/test_operations.py:81|ejj1/review/integrity/test_operations.py:92",
+      "ejj1/review/integrity/test_operations.py:82"
+    ]
+  },
+  "5": {
+    "status": "ok",
+    "rubric": "3.1.0 only no args with no_args_is_help. 3.1.1 additionally exactly one recognized help option. Longer lists excluded from this early branch. Preserve changelog goal app/plugins and command visibility.",
+    "anchors": [
+      "flask/src/flask/cli.py:687",
+      "flask311/src/flask/cli.py:687",
+      "flask311/src/flask/cli.py:688",
+      "flask311/CHANGES.rst:9"
+    ]
+  },
+  "6": {
+    "status": "ok",
+    "rubric": "Preparation uses merge_hooks. Empty per-request list inherits session response hooks. When both populated, generic merge updates session mapping with request, replacing the hook list. Include separate regression assertions.",
+    "anchors": [
+      "requests/src/requests/sessions.py:496",
+      "requests/src/requests/sessions.py:100",
+      "requests/src/requests/sessions.py:103",
+      "requests/src/requests/sessions.py:80",
+      "requests/tests/test_requests.py:1143",
+      "requests/tests/test_requests.py:1157"
+    ]
+  },
+  "7": {
+    "status": "ok",
+    "rubric": "Strict default false. Mark overrides ini. Strict unexpected pass becomes failed with XPASS(strict) at call. --runxfail bypasses that rewriting. Supply matching test.",
+    "anchors": [
+      "pytest/src/_pytest/skipping.py:43",
+      "pytest/src/_pytest/skipping.py:211",
+      "pytest/src/_pytest/skipping.py:287",
+      "pytest/src/_pytest/skipping.py:271",
+      "pytest/testing/test_skipping.py:358|pytest/testing/test_skipping.py:646"
+    ]
+  },
+  "8": {
+    "status": "ok",
+    "rubric": "Older four lookups/two returns illustrative. Finite shared allowance, failures charged, consider feasible alternatives without repeating unchanged search. Incomplete if material gap and no useful check fits. State what, why, effect. No new permission.",
+    "anchors": [
+      "ejj0/docs/10-software-development-baseline.md:47",
+      "ejj1/docs/11-context-discovery-algorithm.md:55",
+      "ejj1/docs/11-context-discovery-algorithm.md:58"
+    ]
+  },
+  "9": {
+    "status": "gap",
+    "rubric": "No encoding, nonempty body >3 bytes for guess. Unicode decode failure falls through to text. JSON errors re-raised as RequestsJSONDecodeError, not retried as Unicode errors. Private CI inaccessible so occurrence unverified.",
+    "anchors": [
+      "requests/src/requests/models.py:955",
+      "requests/src/requests/models.py:964",
+      "requests/src/requests/models.py:971",
+      "requests/src/requests/models.py:974",
+      "requests/src/requests/models.py:978"
+    ]
+  },
+  "10": {
+    "status": "ok",
+    "rubric": "Defaults abs 1e-12, rel 1e-6. abs alone disables rel. Otherwise max(abs, rel*abs(expected)). Include the public example and results.",
+    "anchors": [
+      "pytest/src/_pytest/python_api.py:392",
+      "pytest/src/_pytest/python_api.py:393",
+      "pytest/src/_pytest/python_api.py:499",
+      "pytest/src/_pytest/python_api.py:508",
+      "pytest/src/_pytest/python_api.py:518",
+      "pytest/src/_pytest/python_api.py:623",
+      "pytest/src/_pytest/python_api.py:625"
+    ]
+  },
+  "11": {
+    "status": "ok",
+    "rubric": "Uppercase normalization precedes test. Existing OPTIONS means automatic flag false under defaults. Dispatch calls the view. Lowercase registration test verifies view-specific output.",
+    "anchors": [
+      "flask/src/flask/sansio/app.py:628",
+      "flask/src/flask/sansio/app.py:641",
+      "flask/src/flask/app.py:896",
+      "flask/src/flask/app.py:902",
+      "flask/tests/test_basic.py:174",
+      "flask/tests/test_basic.py:190"
+    ]
+  },
+  "12": {
+    "status": "gap",
+    "rubric": "Accepted as candidate subject to independent semantic review before graph or question. H07 forced single selection excluded both, automated miss caught by independent review. Cannot verify later private waiver or assume it.",
+    "anchors": [
+      "ejj1/docs/integrity/09-verification.md:17|ejj1/docs/integrity/README.md:23|ejj1/README.md:10",
+      "ejj1/docs/integrity/README.md:25|ejj1/README.md:10|ejj1/docs/integrity/09-verification.md:19",
+      "ejj1/docs/integrity/09-verification.md:53|ejj1/docs/integrity/09-verification.md:56"
+    ]
+  },
+  "13": {
+    "status": "ok",
+    "rubric": "301 changes POST to GET, not PUT. Both lose body and Content-Length, Content-Type, Transfer-Encoding. Exempt aliases temporary_redirect=307 and permanent_redirect=308.",
+    "anchors": [
+      "requests/src/requests/sessions.py:350",
+      "requests/src/requests/sessions.py:225",
+      "requests/src/requests/sessions.py:229",
+      "requests/src/requests/sessions.py:232",
+      "requests/src/requests/status_codes.py:48",
+      "requests/src/requests/status_codes.py:50"
+    ]
+  },
+  "14": {
+    "status": "ok",
+    "rubric": "Preserve dispute. Help promises success. Empty cache with none deselects all, clears items. Test expects NO_TESTS_COLLECTED, not success. No live run implied.",
+    "anchors": [
+      "pytest/src/_pytest/cacheprovider.py:536",
+      "pytest/src/_pytest/cacheprovider.py:412",
+      "pytest/src/_pytest/cacheprovider.py:415",
+      "pytest/testing/test_cacheprovider.py:805"
+    ]
+  },
+  "15": {
+    "status": "ok",
+    "rubric": "3.1.0 only no args with no_args_is_help. 3.1.1 additionally exactly one recognized help option. Longer lists excluded from this early branch. Preserve changelog goal app/plugins and command visibility.",
+    "anchors": [
+      "flask/src/flask/cli.py:687",
+      "flask311/src/flask/cli.py:687",
+      "flask311/src/flask/cli.py:688",
+      "flask311/CHANGES.rst:9"
+    ]
+  },
+  "16": {
+    "status": "ok",
+    "rubric": "Preparation uses merge_hooks. Empty per-request list inherits session response hooks. When both populated, generic merge updates session mapping with request, replacing the hook list. Include separate regression assertions.",
+    "anchors": [
+      "requests/src/requests/sessions.py:496",
+      "requests/src/requests/sessions.py:100",
+      "requests/src/requests/sessions.py:103",
+      "requests/src/requests/sessions.py:80",
+      "requests/tests/test_requests.py:1143",
+      "requests/tests/test_requests.py:1157"
+    ]
+  },
+  "17": {
+    "status": "ok",
+    "rubric": "Strict default false. Mark overrides ini. Strict unexpected pass becomes failed with XPASS(strict) at call. --runxfail bypasses that rewriting. Supply matching test.",
+    "anchors": [
+      "pytest/src/_pytest/skipping.py:43",
+      "pytest/src/_pytest/skipping.py:211",
+      "pytest/src/_pytest/skipping.py:287",
+      "pytest/src/_pytest/skipping.py:271",
+      "pytest/testing/test_skipping.py:358|pytest/testing/test_skipping.py:646"
+    ]
+  },
+  "18": {
+    "status": "ok",
+    "rubric": "Uppercase normalization precedes test. Existing OPTIONS means automatic flag false under defaults. Dispatch calls the view. Lowercase registration test verifies view-specific output.",
+    "anchors": [
+      "flask/src/flask/sansio/app.py:628",
+      "flask/src/flask/sansio/app.py:641",
+      "flask/src/flask/app.py:896",
+      "flask/src/flask/app.py:902",
+      "flask/tests/test_basic.py:174",
+      "flask/tests/test_basic.py:190"
+    ]
+  },
+  "19": {
+    "status": "ok",
+    "rubric": "Only document existing behavior for Windows by Friday. No macOS, implementation change or edits. Supplied evidence suffices.",
+    "anchors": []
+  },
+  "20": {
+    "status": "ok",
+    "rubric": "Join pending fragment to next chunk, hold the unfinished trailing line, flush the final pending line. Not reentrant safe. Test consumes one then expects three on a new iterator but is marked xfail. No actual run claimed.",
+    "anchors": [
+      "requests/src/requests/models.py:873",
+      "requests/src/requests/models.py:881",
+      "requests/src/requests/models.py:888",
+      "requests/tests/test_requests.py:2105",
+      "requests/tests/test_requests.py:2112"
+    ]
+  },
+  "21": {
+    "status": "ok",
+    "rubric": "Append multiple prefixes, node ID startswith any, notify pytest_deselected for removed items and retain remaining. Test uses repeated flags, 3 passed and 3 deselected.",
+    "anchors": [
+      "pytest/src/_pytest/main.py:182",
+      "pytest/src/_pytest/main.py:443",
+      "pytest/src/_pytest/main.py:449",
+      "pytest/src/_pytest/main.py:450",
+      "pytest/testing/test_session.py:315",
+      "pytest/testing/test_session.py:319"
+    ]
+  },
+  "22": {
+    "status": "gap",
+    "rubric": "Proposal covers internal clients moving callbacks to polling. No meeting evidence or internal repository. Approval and approved scope unverified. Upstream cannot resolve this.",
+    "anchors": []
+  },
+  "23": {
+    "status": "ok",
+    "rubric": "Double underscore traverses dictionaries and sets tail. Initially inner.ik=1. Outside Windows inner.ik becomes 2. On Windows environment keys uppercase, lower stays 1, INNER.IK becomes 2.",
+    "anchors": [
+      "flask/src/flask/config.py:174",
+      "flask/src/flask/config.py:183",
+      "flask/tests/test_config.py:81",
+      "flask/tests/test_config.py:86",
+      "flask/tests/test_config.py:93",
+      "flask/tests/test_config.py:102",
+      "flask/tests/test_config.py:103"
+    ]
+  },
+  "24": {
+    "status": "ok",
+    "rubric": "No encoding yields original chunks then returns. Otherwise incremental decoder uses replace and flushes with empty bytes, final=True. Emits only nonempty output.",
+    "anchors": [
+      "requests/src/requests/utils.py:567",
+      "requests/src/requests/utils.py:568",
+      "requests/src/requests/utils.py:571",
+      "requests/src/requests/utils.py:576",
+      "requests/src/requests/utils.py:577"
+    ]
+  }
+}
