@@ -1,8 +1,33 @@
 # EJJ Context Discovery
 
-How can Codex find the evidence needed to recover a user's intent and check that no essential duty, qualification or valid choice was lost?
+A two-file skill for finding the original evidence behind an everyday software development request in ChatGPT Work or Codex. It follows [the v0.1 algorithm](docs/11-context-discovery-algorithm.md) and stops with the evidence and any material gaps.
 
-Start with the [project overview](docs/01-overview.md) and [three-skill design](docs/design/01-skill-architecture.md). The design connects Discovery, Evaluation and [EJJ Intent Recovery](https://github.com/ejacklab/ejj-intent-recovery). This repository contains specifications, synthetic examples and research checks. It does not deploy a retrieval service.
+**[Download the v0.1 package](dist/ejj-context-discovery-v0.1.zip)** · [Execution instructions](.agents/skills/ejj-context-discovery/SKILL.md) · [Engineering concept](.agents/skills/ejj-context-discovery/references/concept.md) · [Trial results and limitations](review/v01/README.md)
+
+## Install
+
+- **Codex** can discover the skill in this checkout under `.agents/skills/`. For another repository, extract the ZIP into its `.agents/skills/` directory. For personal use, extract it into `~/.agents/skills/`. Choose one location. The resulting folder should be `ejj-context-discovery/` with `SKILL.md` directly inside. Start a fresh session and check the skills list.
+- **ChatGPT Work** users with skill upload enabled can import the ZIP through the workspace’s skill manager. Enable the skill and select it by name in a fresh conversation. Upload availability and selection depend on the workspace. Live Work installation was not tested.
+
+The archive contains only `SKILL.md` and `references/concept.md`. Keep them together. No runtime dependency, service, subagent, setup script or generated report is required.
+
+## Try it
+
+**Explicit in Codex**
+
+> $ejj-context-discovery Find the original requirement and the current implementation of the upload exception. Two project reads maximum. No edits.
+
+**Natural request for implicit selection where available**
+
+> Gather the project context behind “keep the second option”. Find the original proposals and any later correction. Leave unresolved approvals open.
+
+The skill reads the concept when its relevant guidance is missing from context. It uses supplied messages first, then the closest applicable originals and only necessary follow-ups. It preserves restrictions and reports what could still change the task. A self-contained request can finish without any project reads.
+
+**Status** · v0.1 is an experimental candidate. The trial found equal evidence coverage in all three conditions. See [activation checks](review/v01/activation/README.md) for what the local Codex client and isolated agents actually did.
+
+## Design background
+
+The [owner’s use case](docs/10-software-development-baseline.md) explains the five sources. The [project overview](docs/01-overview.md) and [three-skill design](docs/design/01-skill-architecture.md) describe the wider proposed workflow with Evaluation and [EJJ Intent Recovery](https://github.com/ejacklab/ejj-intent-recovery). This package performs discovery only. The historical studies below concern the wider design.
 
 ## Current specifications
 

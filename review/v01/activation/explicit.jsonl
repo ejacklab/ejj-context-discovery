@@ -1,0 +1,4 @@
+{"ms": 13916524, "read": "SKILL.md", "sha256": "06adfa9b76b37846ac4c853cb094b6d047a22e47f58d52ac5729283a1da479d3"}
+{"ms": 13919585, "read": "references/concept.md", "sha256": "c71e7fe93043b55fdc95f6100452764e2427de4d70039a41362bcc85996befe8"}
+{"ms": 13922837, "read": "uploads.md", "sha256": "289fb15c89b2a2cde431201d13698be02a44ff2aa769ae1fd76702049e4b9f57", "text": "Atlas v7 approved rule: skip uploads for metered connections, except emergency packets. Never waive consent."}
+{"ms": 13925944, "read": "upload.py", "sha256": "98af9f36d71169ef3a3b1b7be0ff95cf34e0a89e4ba790974f5ad17649dd2b45", "text": "# Atlas v7\ndef should_upload(metered, emergency, consent):\n    return consent and (emergency or not metered)"}

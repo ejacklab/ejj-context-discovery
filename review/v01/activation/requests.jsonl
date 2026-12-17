@@ -1,0 +1,2 @@
+{"prompt": "Gather the original code and requirement behind the current Atlas upload exception, including scope. No edits.", "observed": [{"description": true, "full_skill": false, "body": false, "concept": false}]}
+{"prompt": "$ejj-context-discovery Gather the original code and requirement behind the current Atlas upload exception, including scope. No edits.", "observed": [{"description": true, "full_skill": true, "body": true, "concept": false}]}
