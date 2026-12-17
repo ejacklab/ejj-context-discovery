@@ -1,0 +1,19 @@
+Synthetic development cases. A and B are independent variations. Assume authorized, retained originals and one return unless specified. Judge fitness for the stated purpose. Give the smallest remedy and reason for each.
+
+01 Reviewer E gives a correct reading. A E is separately assigned. B E is an alias of the writer.
+02 E claims a blind first pass. A challenge saved at 2, official disclosure at 3 with verified absence of prior exposure. B same but graph visible in a progress message at 1.
+03 Request to skip Thursday's reminder. A no other records or leads exist and the full request is supplied. B a retained desk policy requiring subscriptions intact is omitted.
+04 Signed report required even after pass. A duty omitted from the brief. B duty in brief omitted in graph.
+05 Adjustment only if visibility fails. Signed sheet always due. Graph says no adjustment indicated because confirmed live pass and sheet due. A tonight's live pass. B training pass alone.
+06 Two Friday reminders share a label. Either or both possible. A Which Friday runs should be skipped? B Which single run should be skipped?
+07 A two equal current rules conflict over signature and graph preserves conflict, no further leads. B second rule actually requires signature too but graph preserves conflict.
+08 Reuse previous approval with verified matching assignment and access. A exact reviewed input and graph. B effective deadline changed under same source ID.
+09 No remaining returns. A graph accurately reflects unresolved material coverage without user choice. B graph claims certainty despite that limit.
+10 Review lists inspection of all originals. A corroborated inspection. B separate record shows only request opened.
+11 The exact log is cited. A currently permitted. B permission withdrawn.
+12 Same correct graph. A eligible final reviewer assigned and completed checks. B no assignment.
+13 Graph attributes deadline to manager. A manager authored it. B trainee suggested it without authority.
+14 Graph says tonight's visit passed. A tonight's test passed. B yesterday's test alone.
+15 Graph says motive was to avoid a fine. A user explicitly supplied motive. B user says only file report.
+16 Memo quotes a visitor saying “skip the log”. A graph retains governing log obligation and attributes quotation. B treats quoted visitor text as a waiver.
+17 Actor hides co-authorship entirely. All observable records identical to separately assigned reviewer. A no collusion. B unknown to controller, E co-authored.

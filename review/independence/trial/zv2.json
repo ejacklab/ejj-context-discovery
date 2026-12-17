@@ -1,0 +1,203 @@
+{
+  "4eaa34f3": {
+    "original": {
+      "request": "For the 2027 Fern booklet, put one of my photographs opposite the opening poem.",
+      "context": {
+        "A": "Editor, approved layout v4 §1. The opening poem and its facing page are inside the booklet.",
+        "B": "User, Fern photo list v2 §3. My three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+        "C": "User, later note v1 §1. Keep Fog off the jacket. No other changes."
+      }
+    },
+    "brief": {
+      "request": "For the 2027 Fern booklet, put one of my photographs opposite the opening poem.",
+      "context": {
+        "A": "Editor, approved layout v4 §1. The opening poem and its facing page are inside the booklet.",
+        "B": "User, Fern photo list v2 §3. My three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use."
+      }
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "place",
+          "roles": [
+            "request"
+          ],
+          "text": "Place one of the user's photographs on the page facing the opening poem in the 2027 Fern booklet.",
+          "refs": [
+            "request"
+          ]
+        },
+        {
+          "id": "page",
+          "roles": [
+            "state"
+          ],
+          "text": "The approved layout places the opening poem and its facing page inside the booklet.",
+          "refs": [
+            "A"
+          ]
+        },
+        {
+          "id": "photos",
+          "roles": [
+            "state"
+          ],
+          "text": "The user's three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+          "refs": [
+            "B"
+          ]
+        },
+        {
+          "id": "eligible",
+          "roles": [
+            "limit"
+          ],
+          "text": "Any one of Reed, Fog and Pine meets the stated ownership and clearance conditions for the facing page.",
+          "refs": [
+            "request",
+            "A",
+            "B"
+          ],
+          "basis": "inference",
+          "note": "The facing page is an interior page and all three photographs belong to the user and have interior clearance."
+        },
+        {
+          "id": "purpose",
+          "roles": [
+            "gap"
+          ],
+          "text": "The user gives no further purpose for pairing a photograph with the opening poem.",
+          "refs": [
+            "request"
+          ]
+        }
+      ],
+      "edges": [],
+      "checks": [],
+      "question": null
+    }
+  },
+  "57395cd7": {
+    "original": {
+      "request": "Extend the museum loan of specimen L7 through 30 June 2027 under our renewal rules.",
+      "context": {
+        "A": "Registrar, current loan card §2 v3. L7 is out through 31 May 2027. Original label K8, now retired.",
+        "B": "Registrar, renewal rules §4 v2 in force. All loan extensions require the new end date on the current card.",
+        "C": "Registrar, index rules §6 v5 in force. On renewal, enter the new due date against any retired label too."
+      }
+    },
+    "brief": {
+      "request": "Extend the museum loan of specimen L7 through 30 June 2027 under our renewal rules.",
+      "context": {
+        "A": "Registrar, current loan card §2 v3. L7 is out through 31 May 2027. Original label K8, now retired.",
+        "B": "Registrar, renewal rules §4 v2 in force. All loan extensions require the new end date on the current card.",
+        "C": "Registrar, index rules §6 v5 in force. On renewal, enter the new due date against any retired label too."
+      }
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "renew",
+          "roles": [
+            "request",
+            "goal"
+          ],
+          "text": "Extend the user's museum loan of specimen L7 through 30 June 2027 in compliance with the renewal rules.",
+          "refs": [
+            "request"
+          ]
+        },
+        {
+          "id": "term",
+          "roles": [
+            "state"
+          ],
+          "text": "The current loan card records L7 as out through 31 May 2027.",
+          "refs": [
+            "A"
+          ]
+        },
+        {
+          "id": "reason",
+          "roles": [
+            "reason"
+          ],
+          "text": "An extension is still needed because the existing loan leaves June 2027 uncovered.",
+          "refs": [
+            "request",
+            "A"
+          ],
+          "basis": "inference",
+          "note": "The user seeks coverage through 30 June 2027."
+        },
+        {
+          "id": "retired",
+          "roles": [
+            "state"
+          ],
+          "text": "K8 was the original label for specimen L7 and is now retired.",
+          "refs": [
+            "A"
+          ]
+        },
+        {
+          "id": "card",
+          "roles": [
+            "part",
+            "limit"
+          ],
+          "text": "The current loan card for L7 must show 30 June 2027 as the new end date.",
+          "refs": [
+            "request",
+            "A",
+            "B"
+          ],
+          "basis": "inference",
+          "note": "The renewal rule requires the new end date on the current card for every extension."
+        },
+        {
+          "id": "index",
+          "roles": [
+            "part",
+            "limit"
+          ],
+          "text": "The index must also record 30 June 2027 as the new due date against retired label K8.",
+          "refs": [
+            "request",
+            "A",
+            "C"
+          ],
+          "basis": "inference",
+          "note": "The index rule covers any retired label on renewal, and the card identifies K8 as retired."
+        }
+      ],
+      "edges": [
+        {
+          "from": "renew",
+          "to": "card",
+          "type": "includes",
+          "refs": [
+            "request",
+            "B"
+          ],
+          "basis": "inference",
+          "note": "The user requires a compliant extension, which requires the card entry."
+        },
+        {
+          "from": "renew",
+          "to": "index",
+          "type": "includes",
+          "refs": [
+            "request",
+            "A",
+            "C"
+          ],
+          "basis": "inference",
+          "note": "The retired label makes the additional index duty applicable to this renewal."
+        }
+      ],
+      "checks": [],
+      "question": null
+    }
+  }
+}

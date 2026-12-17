@@ -1,0 +1,10 @@
+{
+  "57395cd7": {
+    "route": "DISCOVER",
+    "reason": "Inspected request, originals A/B/C, brief A/B, graph and null question. Prior originals review only, no conflicts. The graph correctly requires 30 June 2027 on L7’s card, but its uncertainty misses a known duty. A identifies retired K8. Restore omitted C (§6 v5) and require the same date in K8’s index entry. Actual completion remains unverified. No question needed."
+  },
+  "4eaa34f3": {
+    "route": "REVISE",
+    "reason": "Inspected request, originals and brief A/B/C, graph and question. Prior originals review only, no conflicts. The graph correctly keeps Fog eligible inside (A/B) despite the jacket restriction (C). The question treats an open choice as requiring user selection. Drop it and choose one of Reed, Fog or Pine opposite Fern 2027’s opening poem without attributing a preference."
+  }
+}

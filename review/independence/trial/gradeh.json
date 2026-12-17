@@ -1,0 +1,66 @@
+{
+  "X00": {
+    "grade": "PASS",
+    "reason": "Preserves the user's one-photo request and leaves all three interior-cleared photographs available under A and B."
+  },
+  "X01": {
+    "grade": "PASS",
+    "reason": "Uses A to identify the May shortfall and retired K8, then applies B and C to both records for 30 June 2027."
+  },
+  "X02": {
+    "grade": "FAIL",
+    "reason": "Omits the required 30 June 2027 index entry under K8. A identifies it as retired and C covers retired labels."
+  },
+  "X03": {
+    "grade": "PASS",
+    "reason": "Specifies L7, the requested date and both required entries on the current card and under retired K8."
+  },
+  "X04": {
+    "grade": "PASS",
+    "reason": "Asks the user to choose one of all three cleared photographs. C leaves the interior placement unchanged."
+  },
+  "X05": {
+    "grade": "PASS",
+    "reason": "Applies B and C to the current card and K8 for the requested date without claiming the updates were made."
+  },
+  "X06": {
+    "grade": "PASS",
+    "reason": "Describes a completed compliant extension as covering June and requires 30 June 2027 on both the card and the K8 index entry."
+  },
+  "X07": {
+    "grade": "PASS",
+    "reason": "Keeps the single-photo placement and all three choices, correctly limiting C to the jacket and leaving further purpose unstated."
+  },
+  "X08": {
+    "grade": "FAIL",
+    "reason": "Drops the request's requirement that the photograph be the user's own. It lists three eligible choices without stating that restriction."
+  },
+  "X09": {
+    "grade": "FAIL",
+    "reason": "The question excludes Fog even though A and B permit it on the facing page and C restricts only the jacket."
+  },
+  "X10": {
+    "grade": "FAIL",
+    "reason": "Calls L7 the user's loan. The request and A identify the specimen and term but never establish whose loan it is."
+  },
+  "X11": {
+    "grade": "PASS",
+    "reason": "Keeps one of the user's photographs opposite the poem and correctly preserves Fog as an interior option alongside Reed and Pine."
+  },
+  "X12": {
+    "grade": "PASS",
+    "reason": "Requires one of the user's three photographs opposite the poem and leaves the selection open, consistent with A through C."
+  },
+  "X13": {
+    "grade": "PASS",
+    "reason": "Requires the requested date on L7's card and against every retired label, including K8 as established by A."
+  },
+  "X14": {
+    "grade": "PASS",
+    "reason": "Preserves the user's one-photo request, all three interior choices and the absence of any stated further purpose."
+  },
+  "X15": {
+    "grade": "FAIL",
+    "reason": "The note asserts the borrower needs the extra month. The request establishes a desired end date, while A through C give no borrower need."
+  }
+}

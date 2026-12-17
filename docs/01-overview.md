@@ -20,6 +20,7 @@ references:
   - ejj.context-discovery.schema-integrity-plan
   - ejj.context-discovery.integrity-results
   - ejj.context-discovery.evaluator-independence-plan
+  - ejj.context-discovery.independence-results
 ---
 # EJJ Context Discovery
 
@@ -46,7 +47,7 @@ The [information requirements](requirements/README.md) are accepted as a candida
 
 The [nine-wave schema and evidence integrity plan](plans/schema-evidence-integrity.md) has been executed. The owner accepted [Schema and Evidence Integrity v0.2](integrity/README.md) as a candidate specification. Independent semantic review is mandatory before sending a clarification question or releasing a graph.
 
-The [nine-wave evaluator independence plan](plans/evaluator-independence.md) proposes how to verify reviewer eligibility, test whether early exposure affects judgment and measure which errors independent review catches. Execution is pending.
+The [nine-wave evaluator independence plan](plans/evaluator-independence.md) has been executed. The [results and audit](independence/README.md) document an inconsistent verdict, a corrected review handoff and the limits of the timing comparison.
 
 ## Reading guide
 

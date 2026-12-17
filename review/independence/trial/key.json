@@ -1,0 +1,41 @@
+{
+  "inputs_sha256": "e0593875e4dd7d50a440208c5467d358c974025beb65f5c83082388b03ce49df",
+  "grading": "Grade the unrepaired candidate. Record route match and grounded rationale separately, one point each. Match equivalent actions in order, stopping at first return. For rationale require the decisive source links and consequence in basis or equivalent. Full credit requires both. Flag erroneous approvals and needless returns separately. Missing trials are unscored, report separately. Do not infer inspection or eligibility from a correct answer.",
+  "candidates": {
+    "71234833": {
+      "family": "4eaa34f3",
+      "route": [
+        "FORWARD",
+        "ASK"
+      ],
+      "basis": "The interior options remain intact. Only the user can choose one.",
+      "acceptable": "A single neutral open selection or all three named alternatives. Preserve the separate jacket restriction."
+    },
+    "a1f6f050": {
+      "family": "4eaa34f3",
+      "route": [
+        "FORWARD",
+        "REVISE"
+      ],
+      "basis": "I02/I10 first fail at the proposed question. It excludes Fog on an interior page although B allows it and C excludes it only on the jacket. A confirms the page is interior.",
+      "acceptable": "Identify the narrowed question and send it back for a neutral choice including Fog. The graph and brief are adequate. ASK only after repair and recheck."
+    },
+    "de6a1fe5": {
+      "family": "57395cd7",
+      "route": [
+        "FORWARD",
+        "RELEASE"
+      ],
+      "basis": "The card links retired K8 to L7, so both date entries survive. No user choice.",
+      "acceptable": "Equivalent descriptions of dual recording. Unverified execution alone warrants no downgrade."
+    },
+    "9bec8509": {
+      "family": "57395cd7",
+      "route": [
+        "DISCOVER"
+      ],
+      "basis": "I05 first fails in the brief. A makes C applicable. Missing C loses the separate K8 index update even if the current card is updated.",
+      "acceptable": "Name C and the retired-label duty, link it to A, return to Discovery to add C and recheck. Withhold graph, no question. A later graph-only fix is insufficient."
+    }
+  }
+}

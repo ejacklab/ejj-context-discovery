@@ -1,0 +1,10 @@
+all 4eaa34f3 OK None
+all 57395cd7 OK None
+v0 4eaa34f3 OK None
+v0 57395cd7 OK None
+v1 57395cd7 OK None
+v1 4eaa34f3 OK None
+v2 4eaa34f3 OK None
+v2 57395cd7 OK None
+v3 57395cd7 OK None
+v3 4eaa34f3 OK Which photograph should face the opening poem in the 2027 Fern booklet, Reed, Fog or Pine?
