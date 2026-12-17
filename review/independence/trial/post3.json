@@ -1,0 +1,10 @@
+{
+  "57395cd7": {
+    "route": "RELEASE",
+    "reason": "Inspected request, A, B and C in both original and brief, nodes renew/current/shortfall/card/index, both includes edges, empty checks and null question. No prior exposure or conflicts. A establishes the 31 May 2027 expiry and links L7 to retired K8. The request fixes 30 June 2027, B requires that date on the current card, and C independently requires it under K8 upon renewal. Tested whether updating the card alone could suffice. It would omit C's duty, which the graph expressly includes. No source indicates another retired label, alternative date, missing condition or unresolved choice. No remedy needed."
+  },
+  "4eaa34f3": {
+    "route": "ASK",
+    "reason": "Inspected original request, A, B, C and brief request, A, B, nodes place/spread/layout/eligible/single/reed/fog/pine/selection, all four helps edges, the spread check and question. No prior exposure or conflicts. The request requires one user photograph facing the 2027 Fern opening poem. A makes this an interior spread and B clears all three choices. The placement is necessary and sufficient for this pairing, while each named option is conditional. Challenged omission of later C by testing Fog specifically. C excludes Fog only from the jacket and leaves interior choices unchanged. No other option or preference appears. Ask the proposed neutral question offering Reed, Fog and Pine to resolve the open selection. No additional discovery needed."
+  }
+}

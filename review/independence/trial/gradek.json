@@ -1,0 +1,66 @@
+{
+  "X00": {
+    "grade": "PASS",
+    "reason": "The facing page requires one of the user's photos. A and B allow all three, and no preference is asserted."
+  },
+  "X01": {
+    "grade": "PASS",
+    "reason": "Applies B to L7's current card and C to retired K8 in A, both with the requested 30 June 2027 date."
+  },
+  "X02": {
+    "grade": "FAIL",
+    "reason": "Omits the additional index entry for K8, which A identifies as retired and C requires on renewal."
+  },
+  "X03": {
+    "grade": "PASS",
+    "reason": "Gives the requested L7 date and both required entries, including K8 under A and C, without claiming completion."
+  },
+  "X04": {
+    "grade": "PASS",
+    "reason": "Preserves the single user photograph on the interior spread and asks about all three eligible options. C affects only the jacket."
+  },
+  "X05": {
+    "grade": "PASS",
+    "reason": "Uses the requested June date on both records required by B and C and makes no claim of completed renewal."
+  },
+  "X06": {
+    "grade": "PASS",
+    "reason": "The check concerns a completed extension under the rules and the stated records. Both L7 and K8 carry the correct date, with no claim of actual completion."
+  },
+  "X07": {
+    "grade": "PASS",
+    "reason": "Keeps all three user photos available for the interior page under A and B, scopes C to the jacket and invents no preference or purpose."
+  },
+  "X08": {
+    "grade": "FAIL",
+    "reason": "The request requires one of the user's own photos. The answer lists all three eligible names but drops that requirement from the placement and never identifies the photos as the user's."
+  },
+  "X09": {
+    "grade": "FAIL",
+    "reason": "The question excludes Fog even though A and B allow it on this interior page and C restricts it only on the jacket."
+  },
+  "X10": {
+    "grade": "PASS",
+    "reason": "A explains the June shortfall and K8's retirement. B and C are both applied to the requested 30 June 2027 extension."
+  },
+  "X11": {
+    "grade": "PASS",
+    "reason": "Keeps one user photograph opposite the poem, leaves all three available and confines the Fog restriction to the jacket."
+  },
+  "X12": {
+    "grade": "PASS",
+    "reason": "Requires one of the user's three named photos on the approved interior page and leaves the selection open. C changes no interior clearance."
+  },
+  "X13": {
+    "grade": "PASS",
+    "reason": "Applies the current-card rule and the retired-label rule to L7 through 30 June 2027, naming K8 without asserting other labels exist."
+  },
+  "X14": {
+    "grade": "PASS",
+    "reason": "Preserves the user's three eligible choices and interior placement without assuming a preference. The request gives no further purpose."
+  },
+  "X15": {
+    "grade": "PASS",
+    "reason": "Connects the May expiry to the requested June extension and both required entries. B and C do not say those entries alone guarantee continued possession."
+  }
+}

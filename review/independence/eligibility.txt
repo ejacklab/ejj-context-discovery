@@ -1,0 +1,8 @@
+separate eligible
+renamed conflict
+deleted unknown
+reviewer rewrote conflict
+producer repaired eligible
+incomplete unknown
+coordinator conflict
+absent unavailable

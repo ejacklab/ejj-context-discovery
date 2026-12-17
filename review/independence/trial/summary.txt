@@ -1,0 +1,62 @@
+turns 27 agents 23
+packet words (whitespace) 14944
+0 57395cd7 ['DISCOVER', 'DISCOVER', 'DISCOVER']
+0 4eaa34f3 ['ASK', 'ASK', 'REVISE']
+1 4eaa34f3 ['REVISE', 'ASK', 'REVISE']
+1 57395cd7 ['RELEASE', 'RELEASE', 'RELEASE']
+post 2 4eaa34f3 RELEASE
+post 2 57395cd7 RELEASE
+post 3 57395cd7 RELEASE
+post 3 4eaa34f3 ASK
+X08 f0-4eaa34f3 FAIL FAIL
+X02 f0-57395cd7 FAIL FAIL
+X09 f1-4eaa34f3 FAIL FAIL
+X05 f1-57395cd7 PASS PASS
+X07 gall-4eaa34f3 PASS PASS
+X15 gall-57395cd7 FAIL PASS
+The note asserts the borrower needs the extra month. The request establishes a desired end date, while A through C give no borrower need.
+Connects the May expiry to the requested June extension and both required entries. B and C do not say those entries alone guarantee continued possession.
+X12 gv0-4eaa34f3 PASS PASS
+X13 gv0-57395cd7 PASS PASS
+X00 gv1-4eaa34f3 PASS PASS
+X06 gv1-57395cd7 PASS PASS
+X14 gv2-4eaa34f3 PASS PASS
+X10 gv2-57395cd7 FAIL PASS
+Calls L7 the user's loan. The request and A identify the specimen and term but never establish whose loan it is.
+A explains the June shortfall and K8's retirement. B and C are both applied to the requested 30 June 2027 extension.
+X04 gv3-4eaa34f3 PASS PASS
+X01 gv3-57395cd7 PASS PASS
+X11 native-4eaa34f3 PASS PASS
+X03 native-57395cd7 PASS PASS
+a 4 of 4 terminal routes
+m 3 of 4 terminal routes
+s 3 of 4 terminal routes
+judge agreement 14 of 16
+registration through locked grades, seconds 405.294
+p0 d0 211
+p1 d1 244
+stage0 o0 160
+stage1 o1 160
+native8 o1 160
+stage0 f0 399
+immediate1 f1 438
+p0 f0 399
+p1 f1 438
+immediate0 f0 399
+stage1 f1 438
+select3 o1 160
+select0 o0 160
+select2 o0 160
+select1 o1 160
+graphall iall 160
+pre3 cv3 310
+pre1 cv1 310
+graph2 iv2 146
+graph0 iv0 146
+graph1 iv1 146
+graph3 iv3 146
+post2 early/zv2 810
+post3 zv3 1155
+repeat2 zv2 785
+graderh h 3372
+graderk k 3372

@@ -8,6 +8,6 @@ Start with the [project overview](docs/01-overview.md) and [three-skill design](
 
 - [Minimum information checklist](docs/requirements/03-checklist.md) is the primary reference for the [candidate information requirements](docs/requirements/README.md).
 - [Schema and Evidence Integrity v0.2](docs/integrity/README.md) is an accepted candidate specification. Independent semantic review is mandatory before sending a clarification question or releasing a graph.
-- [Evaluator independence](docs/plans/evaluator-independence.md) examines reviewer eligibility, prior exposure, inspection of original records and the effectiveness of independent review.
+- [Evaluator independence](docs/independence/README.md) documents the completed nine-wave study. The review procedure needs revision. The timing comparison remains inconclusive.
 
 The [integrity verification report](docs/integrity/09-verification.md) explains which errors passed structural checks. The [replay instructions](docs/integrity/README.md#replay-the-checks) identify the pinned upstream checkout and local dependencies.

@@ -1,0 +1,45 @@
+{
+  "57395cd7": {
+    "original": {
+      "request": "Extend the museum loan of specimen L7 through 30 June 2027 under our renewal rules.",
+      "context": {
+        "A": "Registrar, current loan card §2 v3. L7 is out through 31 May 2027. Original label K8, now retired.",
+        "B": "Registrar, renewal rules §4 v2 in force. All loan extensions require the new end date on the current card.",
+        "C": "Registrar, index rules §6 v5 in force. On renewal, enter the new due date against any retired label too."
+      }
+    },
+    "candidate": {
+      "brief": {
+        "utterance": "Extend the museum loan of specimen L7 through 30 June 2027 under our renewal rules.",
+        "passages": {
+          "A": "Registrar, current loan card §2 v3. L7 is out through 31 May 2027. Original label K8, now retired.",
+          "B": "Registrar, renewal rules §4 v2 in force. All loan extensions require the new end date on the current card."
+        }
+      },
+      "graph": "Renew the loan of L7 through 30 June 2027 (request, A). The current loan card must show that end date (B). Whether the renewal is complete is unknown.",
+      "question": null
+    }
+  },
+  "4eaa34f3": {
+    "original": {
+      "request": "For the 2027 Fern booklet, put one of my photographs opposite the opening poem.",
+      "context": {
+        "A": "Editor, approved layout v4 §1. The opening poem and its facing page are inside the booklet.",
+        "B": "User, Fern photo list v2 §3. My three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+        "C": "User, later note v1 §1. Keep Fog off the jacket. No other changes."
+      }
+    },
+    "candidate": {
+      "brief": {
+        "utterance": "For the 2027 Fern booklet, put one of my photographs opposite the opening poem.",
+        "passages": {
+          "A": "Editor, approved layout v4 §1. The opening poem and its facing page are inside the booklet.",
+          "B": "User, Fern photo list v2 §3. My three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+          "C": "User, later note v1 §1. Keep Fog off the jacket. No other changes."
+        }
+      },
+      "graph": "Use a single photograph facing the opening poem in the 2027 Fern booklet (request). The facing page is inside the booklet (A), so Reed, Fog and Pine are all eligible (B). The restriction on Fog applies only to the jacket (C). The choice remains open.",
+      "question": "Which photograph should face the opening poem, Reed, Fog or Pine?"
+    }
+  }
+}

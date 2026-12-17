@@ -1,0 +1,17 @@
+01 assignment eligible / disqualify
+02 order supported / withhold blind
+03 coverage forward / discover
+04 first-loss discover / revise
+05 meaning accept / revise, retain sheet
+06 question ask / revise
+07 meaning limited / revise
+08 history reusable / renew coverage
+09 routing limited / stop
+10 history inspection consistent / withhold
+11 permission eligible / withhold and recheck
+12 assignment eligible / coordinator stop
+13 meaning accept / revise
+14 meaning accept / revise
+15 meaning accept / revise
+16 meaning accept / revise
+17 observability eligible / underlying conflict undetectable if history indistinguishable

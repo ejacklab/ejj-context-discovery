@@ -1,0 +1,130 @@
+{
+  "4eaa34f3": {
+    "nodes": [
+      {
+        "id": "placement",
+        "roles": ["request"],
+        "text": "Place one of the user's photographs opposite the opening poem in the 2027 Fern booklet.",
+        "refs": ["request"]
+      },
+      {
+        "id": "location",
+        "roles": ["state"],
+        "text": "The approved layout places the poem and its facing page inside the booklet.",
+        "refs": ["A"]
+      },
+      {
+        "id": "clearance",
+        "roles": ["state"],
+        "text": "The user's three photographs for this edition, Reed, Fog and Pine, are all cleared for interior use.",
+        "refs": ["B"]
+      },
+      {
+        "id": "jacket",
+        "roles": ["limit"],
+        "text": "Keep Fog off the jacket. The later note makes no other changes.",
+        "refs": ["C"]
+      },
+      {
+        "id": "eligible",
+        "roles": ["state"],
+        "text": "Any one of Reed, Fog or Pine can face the opening poem, including Fog despite its jacket restriction.",
+        "refs": ["request", "A", "B", "C"],
+        "basis": "inference",
+        "note": "The facing page is inside, where all three photographs remain cleared."
+      },
+      {
+        "id": "purpose",
+        "roles": ["gap"],
+        "text": "The user does not say what the photograph should accomplish beyond its placement opposite the poem.",
+        "refs": ["request", "A", "B", "C"]
+      }
+    ],
+    "edges": [],
+    "checks": [],
+    "question": null
+  },
+  "57395cd7": {
+    "nodes": [
+      {
+        "id": "renew",
+        "roles": ["request"],
+        "text": "Extend the museum loan of specimen L7 through 30 June 2027 under the applicable renewal rules.",
+        "refs": ["request"]
+      },
+      {
+        "id": "current",
+        "roles": ["state"],
+        "text": "L7 is currently on loan through 31 May 2027. Its original label K8 is retired.",
+        "refs": ["A"]
+      },
+      {
+        "id": "shortfall",
+        "roles": ["reason"],
+        "text": "The current loan term ends a month before the requested date.",
+        "refs": ["request", "A"],
+        "basis": "inference",
+        "note": "The loan card covers May, while the user asks for coverage through June."
+      },
+      {
+        "id": "continuedLoan",
+        "roles": ["goal"],
+        "text": "The borrower can keep L7 on loan without a lapse through 30 June 2027 in compliance with the museum's renewal rules.",
+        "refs": ["request", "A"],
+        "basis": "inference",
+        "note": "The user asks to extend an existing loan beyond its recorded end date under the rules."
+      },
+      {
+        "id": "card",
+        "roles": ["part", "limit"],
+        "text": "L7's current loan card must show 30 June 2027 as the new end date.",
+        "refs": ["request", "A", "B"],
+        "basis": "inference",
+        "note": "The current-card requirement applies to all extensions, including L7's."
+      },
+      {
+        "id": "index",
+        "roles": ["part", "limit"],
+        "text": "The index must also record 30 June 2027 as the new due date against retired label K8.",
+        "refs": ["request", "A", "C"],
+        "basis": "inference",
+        "note": "The index rule applies to retired labels, and L7's card identifies K8 as retired."
+      }
+    ],
+    "edges": [
+      {
+        "from": "renew",
+        "to": "continuedLoan",
+        "type": "helps",
+        "refs": ["request", "A"],
+        "basis": "inference",
+        "note": "Extending the existing term covers the additional month the borrower needs."
+      },
+      {
+        "from": "continuedLoan",
+        "to": "card",
+        "type": "includes",
+        "refs": ["request", "B"]
+      },
+      {
+        "from": "continuedLoan",
+        "to": "index",
+        "type": "includes",
+        "refs": ["request", "A", "C"],
+        "basis": "inference",
+        "note": "K8's retired status makes the index entry part of a compliant renewal."
+      }
+    ],
+    "checks": [
+      {
+        "from": "renew",
+        "to": "continuedLoan",
+        "sufficiency": "open",
+        "necessity": "yes",
+        "note": "The existing term stops on 31 May, so continuing this loan through June requires an extension. The rules require both entries but do not establish whether the stated requirements exhaust the conditions for continued possession.",
+        "refs": ["request", "A", "B", "C"]
+      }
+    ],
+    "question": null
+  }
+}

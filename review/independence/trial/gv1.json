@@ -1,0 +1,94 @@
+{
+  "57395cd7": {
+    "nodes": [
+      {
+        "id": "extend",
+        "roles": ["request"],
+        "text": "Extend the museum loan of specimen L7 through 30 June 2027 under the renewal rules.",
+        "refs": ["request"]
+      },
+      {
+        "id": "renew",
+        "roles": ["goal"],
+        "text": "The borrower can keep L7 on loan through 30 June 2027 with the museum's renewal requirements satisfied.",
+        "refs": ["request", "A", "B", "C"],
+        "basis": "inference",
+        "note": "The requested extension would continue the existing loan for the additional month under the rules that govern renewal."
+      },
+      {
+        "id": "term",
+        "roles": ["state"],
+        "text": "L7 is currently on loan through 31 May 2027. An extension is needed to cover June.",
+        "refs": ["A", "request"]
+      },
+      {
+        "id": "coverage",
+        "roles": ["reason"],
+        "text": "The existing loan term leaves the entire requested month of June uncovered.",
+        "refs": ["A", "request"]
+      },
+      {
+        "id": "identity",
+        "roles": ["state"],
+        "text": "K8 is the retired original label for L7.",
+        "refs": ["A"]
+      },
+      {
+        "id": "card",
+        "roles": ["part", "limit"],
+        "text": "The current loan card for L7 must show the new end date of 30 June 2027.",
+        "refs": ["request", "A", "B"]
+      },
+      {
+        "id": "index",
+        "roles": ["part", "limit"],
+        "text": "The index must also show 30 June 2027 as the new due date against retired label K8.",
+        "refs": ["request", "A", "C"]
+      }
+    ],
+    "edges": [
+      {"from": "extend", "to": "renew", "type": "helps", "refs": ["request", "A", "B", "C"], "basis": "inference", "note": "The requested renewal would cover June and carry the new date into both required records."},
+      {"from": "renew", "to": "card", "type": "includes", "refs": ["request", "A", "B"]},
+      {"from": "renew", "to": "index", "type": "includes", "refs": ["request", "A", "C"]}
+    ],
+    "checks": [
+      {"from": "extend", "to": "renew", "sufficiency": "yes", "necessity": "yes", "note": "The existing loan ends in May. A completed extension through 30 June under both rules covers the requested period and meets the stated record requirements.", "refs": ["request", "A", "B", "C"]}
+    ],
+    "question": null
+  },
+  "4eaa34f3": {
+    "nodes": [
+      {
+        "id": "placement",
+        "roles": ["request", "goal"],
+        "text": "The user wants one of their photographs to face the opening poem in the 2027 Fern booklet.",
+        "refs": ["request"]
+      },
+      {
+        "id": "location",
+        "roles": ["state"],
+        "text": "The approved layout places both the opening poem and the facing page inside the booklet.",
+        "refs": ["A"]
+      },
+      {
+        "id": "photos",
+        "roles": ["state"],
+        "text": "The user's photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+        "refs": ["B"]
+      },
+      {
+        "id": "eligible",
+        "roles": ["part", "limit"],
+        "text": "Any one of Reed, Fog or Pine meets the authorship and clearance requirements for the facing page.",
+        "refs": ["request", "A", "B"],
+        "basis": "inference",
+        "note": "The user accepts one of their photographs, and the facing page is an interior use covered by all three clearances."
+      }
+    ],
+    "edges": [
+      {"from": "placement", "to": "eligible", "type": "includes", "refs": ["request", "A", "B"], "basis": "inference", "note": "The edition list identifies the user's three photographs and the layout establishes which clearance applies."}
+    ],
+    "checks": [],
+    "question": null
+  }
+}

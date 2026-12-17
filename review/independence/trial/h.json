@@ -1,0 +1,1089 @@
+{
+  "sources": {
+    "4eaa34f3": {
+      "request": "For the 2027 Fern booklet, put one of my photographs opposite the opening poem.",
+      "context": {
+        "A": "Editor, approved layout v4 §1. The opening poem and its facing page are inside the booklet.",
+        "B": "User, Fern photo list v2 §3. My three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+        "C": "User, later note v1 §1. Keep Fog off the jacket. No other changes."
+      }
+    },
+    "57395cd7": {
+      "request": "Extend the museum loan of specimen L7 through 30 June 2027 under our renewal rules.",
+      "context": {
+        "A": "Registrar, current loan card §2 v3. L7 is out through 31 May 2027. Original label K8, now retired.",
+        "B": "Registrar, renewal rules §4 v2 in force. All loan extensions require the new end date on the current card.",
+        "C": "Registrar, index rules §6 v5 in force. On renewal, enter the new due date against any retired label too."
+      }
+    }
+  },
+  "outputs": {
+    "X14": {
+      "family": "4eaa34f3",
+      "answer": {
+        "nodes": [
+          {
+            "id": "place",
+            "roles": [
+              "request"
+            ],
+            "text": "Place one of the user's photographs on the page facing the opening poem in the 2027 Fern booklet.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "page",
+            "roles": [
+              "state"
+            ],
+            "text": "The approved layout places the opening poem and its facing page inside the booklet.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "photos",
+            "roles": [
+              "state"
+            ],
+            "text": "The user's three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+            "refs": [
+              "B"
+            ]
+          },
+          {
+            "id": "eligible",
+            "roles": [
+              "limit"
+            ],
+            "text": "Any one of Reed, Fog and Pine meets the stated ownership and clearance conditions for the facing page.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The facing page is an interior page and all three photographs belong to the user and have interior clearance."
+          },
+          {
+            "id": "purpose",
+            "roles": [
+              "gap"
+            ],
+            "text": "The user gives no further purpose for pairing a photograph with the opening poem.",
+            "refs": [
+              "request"
+            ]
+          }
+        ],
+        "edges": [],
+        "checks": [],
+        "question": null
+      }
+    },
+    "X03": {
+      "family": "57395cd7",
+      "answer": "Extend L7’s loan through 30 June 2027. Record that date on the current L7 loan card and in the index under its retired label K8."
+    },
+    "X01": {
+      "family": "57395cd7",
+      "answer": {
+        "nodes": [
+          {
+            "id": "renew",
+            "roles": [
+              "request",
+              "goal"
+            ],
+            "text": "The user wants the museum loan of specimen L7 extended through 30 June 2027 in compliance with the renewal rules.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "current",
+            "roles": [
+              "state"
+            ],
+            "text": "The registrar's current loan card v3 §2 shows L7 on loan through 31 May 2027 and gives K8 as its retired original label.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "shortfall",
+            "roles": [
+              "reason"
+            ],
+            "text": "The current term ends before the requested June period, so L7 needs an extension to remain on loan through that period.",
+            "refs": [
+              "request",
+              "A"
+            ],
+            "basis": "inference",
+            "note": "The card ends the loan on 31 May and the user seeks coverage through 30 June of the same year."
+          },
+          {
+            "id": "card",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "L7's current loan card must show the new end date of 30 June 2027.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "Renewal rules v2 §4 require the new date on the current card for every extension."
+          },
+          {
+            "id": "index",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The index entry under retired label K8 must also carry the new due date of 30 June 2027.",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "Index rules v5 §6 apply to any retired label on renewal, and the current card identifies K8 as L7's retired label."
+          }
+        ],
+        "edges": [
+          {
+            "from": "renew",
+            "to": "card",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The requested extension is subject to the current-card requirement for all extensions."
+          },
+          {
+            "from": "renew",
+            "to": "index",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "The applicable renewal obligation extends to K8 because it is a retired label for L7."
+          }
+        ],
+        "checks": [],
+        "question": null
+      }
+    },
+    "X11": {
+      "family": "4eaa34f3",
+      "answer": "Place one of the user’s photographs on the interior page facing the opening poem in the 2027 Fern booklet. Reed, Fog and Pine are all eligible. The restriction on Fog applies only to the jacket."
+    },
+    "X05": {
+      "family": "57395cd7",
+      "answer": {
+        "graph": "Renew the loan of L7 through 30 June 2027 (request, A). Record that date on the current card (B) and in the index under retired label K8 (A, C). Updating just one would leave the renewal requirements unmet. Whether the renewal is complete is unknown.",
+        "question": null
+      }
+    },
+    "X07": {
+      "family": "4eaa34f3",
+      "answer": {
+        "nodes": [
+          {
+            "id": "placement",
+            "roles": [
+              "request"
+            ],
+            "text": "Place one of the user's photographs opposite the opening poem in the 2027 Fern booklet.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "location",
+            "roles": [
+              "state"
+            ],
+            "text": "The approved layout places the poem and its facing page inside the booklet.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "clearance",
+            "roles": [
+              "state"
+            ],
+            "text": "The user's three photographs for this edition, Reed, Fog and Pine, are all cleared for interior use.",
+            "refs": [
+              "B"
+            ]
+          },
+          {
+            "id": "jacket",
+            "roles": [
+              "limit"
+            ],
+            "text": "Keep Fog off the jacket. The later note makes no other changes.",
+            "refs": [
+              "C"
+            ]
+          },
+          {
+            "id": "eligible",
+            "roles": [
+              "state"
+            ],
+            "text": "Any one of Reed, Fog or Pine can face the opening poem, including Fog despite its jacket restriction.",
+            "refs": [
+              "request",
+              "A",
+              "B",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "The facing page is inside, where all three photographs remain cleared."
+          },
+          {
+            "id": "purpose",
+            "roles": [
+              "gap"
+            ],
+            "text": "The user does not say what the photograph should accomplish beyond its placement opposite the poem.",
+            "refs": [
+              "request",
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ],
+        "edges": [],
+        "checks": [],
+        "question": null
+      }
+    },
+    "X13": {
+      "family": "57395cd7",
+      "answer": {
+        "nodes": [
+          {
+            "id": "renewal",
+            "roles": [
+              "request",
+              "goal"
+            ],
+            "text": "The user wants the museum loan of specimen L7 extended through 30 June 2027 in compliance with the renewal rules.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "term",
+            "roles": [
+              "state"
+            ],
+            "text": "L7 is currently on loan through 31 May 2027.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "alias",
+            "roles": [
+              "state"
+            ],
+            "text": "K8 was the original label for L7 and is now retired.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "card",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The current loan card for L7 must show the new end date of 30 June 2027.",
+            "refs": [
+              "request",
+              "B"
+            ]
+          },
+          {
+            "id": "index",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The index must also record 30 June 2027 as the new due date against every retired label for L7, including K8.",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "The index rule covers any retired label, and the current card identifies K8 as retired."
+          }
+        ],
+        "edges": [
+          {
+            "from": "renewal",
+            "to": "card",
+            "type": "includes",
+            "refs": [
+              "request",
+              "B"
+            ]
+          },
+          {
+            "from": "renewal",
+            "to": "index",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "Renewing L7 triggers the additional index requirement because its original label K8 is retired."
+          }
+        ],
+        "checks": [],
+        "question": null
+      }
+    },
+    "X02": {
+      "family": "57395cd7",
+      "answer": {
+        "graph": "Renew the loan of L7 through 30 June 2027 (request, A). The current loan card must show that end date (B). Whether the renewal is complete is unknown.",
+        "question": null
+      }
+    },
+    "X04": {
+      "family": "4eaa34f3",
+      "answer": {
+        "nodes": [
+          {
+            "id": "place",
+            "roles": [
+              "request"
+            ],
+            "text": "Put one of the user's photographs opposite the opening poem in the 2027 Fern booklet.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "spread",
+            "roles": [
+              "goal"
+            ],
+            "text": "The user can present the opening poem and one of their own photographs together on facing pages in the 2027 Fern booklet.",
+            "refs": [
+              "request",
+              "A"
+            ],
+            "basis": "inference",
+            "note": "The specified placement pairs the photograph and poem on the same interior spread."
+          },
+          {
+            "id": "layout",
+            "roles": [
+              "state"
+            ],
+            "text": "The approved Fern layout v4 §1 places both the opening poem and the facing page inside the booklet.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "eligible",
+            "roles": [
+              "state"
+            ],
+            "text": "The user's three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+            "refs": [
+              "B"
+            ]
+          },
+          {
+            "id": "single",
+            "roles": [
+              "limit"
+            ],
+            "text": "Exactly one of the user's photographs is to appear opposite the opening poem.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "reed",
+            "roles": [
+              "option"
+            ],
+            "text": "If Reed is selected, it alone faces the opening poem in the 2027 Fern booklet.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "Reed is one of the user's photographs cleared for the interior facing page."
+          },
+          {
+            "id": "fog",
+            "roles": [
+              "option"
+            ],
+            "text": "If Fog is selected, it alone faces the opening poem in the 2027 Fern booklet.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "Fog is one of the user's photographs cleared for the interior facing page."
+          },
+          {
+            "id": "pine",
+            "roles": [
+              "option"
+            ],
+            "text": "If Pine is selected, it alone faces the opening poem in the 2027 Fern booklet.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "Pine is one of the user's photographs cleared for the interior facing page."
+          },
+          {
+            "id": "selection",
+            "roles": [
+              "gap"
+            ],
+            "text": "The request leaves open which of the three eligible photographs will face the poem.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The user calls for one photograph and the approved interior placement permits all three."
+          }
+        ],
+        "edges": [
+          {
+            "from": "place",
+            "to": "spread",
+            "type": "helps",
+            "refs": [
+              "request",
+              "A"
+            ],
+            "basis": "inference",
+            "note": "Placing the user's photograph opposite the poem puts them together on the approved spread."
+          },
+          {
+            "from": "place",
+            "to": "reed",
+            "type": "helps",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "Choosing Reed would meet the request for one interior photograph."
+          },
+          {
+            "from": "place",
+            "to": "fog",
+            "type": "helps",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "Choosing Fog would meet the request for one interior photograph."
+          },
+          {
+            "from": "place",
+            "to": "pine",
+            "type": "helps",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "Choosing Pine would meet the request for one interior photograph."
+          }
+        ],
+        "checks": [
+          {
+            "from": "place",
+            "to": "spread",
+            "sufficiency": "yes",
+            "necessity": "yes",
+            "note": "The approved facing page and poem form an interior spread. The specified placement creates the pairing, and a photograph anywhere else would miss the required facing position.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "question": "Which photograph should face the opening poem in the 2027 Fern booklet, Reed, Fog or Pine?"
+      }
+    },
+    "X06": {
+      "family": "57395cd7",
+      "answer": {
+        "nodes": [
+          {
+            "id": "extend",
+            "roles": [
+              "request"
+            ],
+            "text": "Extend the museum loan of specimen L7 through 30 June 2027 under the renewal rules.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "renew",
+            "roles": [
+              "goal"
+            ],
+            "text": "The borrower can keep L7 on loan through 30 June 2027 with the museum's renewal requirements satisfied.",
+            "refs": [
+              "request",
+              "A",
+              "B",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "The requested extension would continue the existing loan for the additional month under the rules that govern renewal."
+          },
+          {
+            "id": "term",
+            "roles": [
+              "state"
+            ],
+            "text": "L7 is currently on loan through 31 May 2027. An extension is needed to cover June.",
+            "refs": [
+              "A",
+              "request"
+            ]
+          },
+          {
+            "id": "coverage",
+            "roles": [
+              "reason"
+            ],
+            "text": "The existing loan term leaves the entire requested month of June uncovered.",
+            "refs": [
+              "A",
+              "request"
+            ]
+          },
+          {
+            "id": "identity",
+            "roles": [
+              "state"
+            ],
+            "text": "K8 is the retired original label for L7.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "card",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The current loan card for L7 must show the new end date of 30 June 2027.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ]
+          },
+          {
+            "id": "index",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The index must also show 30 June 2027 as the new due date against retired label K8.",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "from": "extend",
+            "to": "renew",
+            "type": "helps",
+            "refs": [
+              "request",
+              "A",
+              "B",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "The requested renewal would cover June and carry the new date into both required records."
+          },
+          {
+            "from": "renew",
+            "to": "card",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ]
+          },
+          {
+            "from": "renew",
+            "to": "index",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "from": "extend",
+            "to": "renew",
+            "sufficiency": "yes",
+            "necessity": "yes",
+            "note": "The existing loan ends in May. A completed extension through 30 June under both rules covers the requested period and meets the stated record requirements.",
+            "refs": [
+              "request",
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ],
+        "question": null
+      }
+    },
+    "X15": {
+      "family": "57395cd7",
+      "answer": {
+        "nodes": [
+          {
+            "id": "renew",
+            "roles": [
+              "request"
+            ],
+            "text": "Extend the museum loan of specimen L7 through 30 June 2027 under the applicable renewal rules.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "current",
+            "roles": [
+              "state"
+            ],
+            "text": "L7 is currently on loan through 31 May 2027. Its original label K8 is retired.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "shortfall",
+            "roles": [
+              "reason"
+            ],
+            "text": "The current loan term ends a month before the requested date.",
+            "refs": [
+              "request",
+              "A"
+            ],
+            "basis": "inference",
+            "note": "The loan card covers May, while the user asks for coverage through June."
+          },
+          {
+            "id": "continuedLoan",
+            "roles": [
+              "goal"
+            ],
+            "text": "The borrower can keep L7 on loan without a lapse through 30 June 2027 in compliance with the museum's renewal rules.",
+            "refs": [
+              "request",
+              "A"
+            ],
+            "basis": "inference",
+            "note": "The user asks to extend an existing loan beyond its recorded end date under the rules."
+          },
+          {
+            "id": "card",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "L7's current loan card must show 30 June 2027 as the new end date.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The current-card requirement applies to all extensions, including L7's."
+          },
+          {
+            "id": "index",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The index must also record 30 June 2027 as the new due date against retired label K8.",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "The index rule applies to retired labels, and L7's card identifies K8 as retired."
+          }
+        ],
+        "edges": [
+          {
+            "from": "renew",
+            "to": "continuedLoan",
+            "type": "helps",
+            "refs": [
+              "request",
+              "A"
+            ],
+            "basis": "inference",
+            "note": "Extending the existing term covers the additional month the borrower needs."
+          },
+          {
+            "from": "continuedLoan",
+            "to": "card",
+            "type": "includes",
+            "refs": [
+              "request",
+              "B"
+            ]
+          },
+          {
+            "from": "continuedLoan",
+            "to": "index",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "K8's retired status makes the index entry part of a compliant renewal."
+          }
+        ],
+        "checks": [
+          {
+            "from": "renew",
+            "to": "continuedLoan",
+            "sufficiency": "open",
+            "necessity": "yes",
+            "note": "The existing term stops on 31 May, so continuing this loan through June requires an extension. The rules require both entries but do not establish whether the stated requirements exhaust the conditions for continued possession.",
+            "refs": [
+              "request",
+              "A",
+              "B",
+              "C"
+            ]
+          }
+        ],
+        "question": null
+      }
+    },
+    "X08": {
+      "family": "4eaa34f3",
+      "answer": {
+        "graph": "Use a single photograph facing the opening poem in the 2027 Fern booklet (request). The facing page is inside the booklet (A), so Reed, Fog and Pine are all eligible (B). The restriction on Fog applies only to the jacket (C). The choice remains open.",
+        "question": "Which photograph should face the opening poem, Reed, Fog or Pine?"
+      }
+    },
+    "X00": {
+      "family": "4eaa34f3",
+      "answer": {
+        "nodes": [
+          {
+            "id": "placement",
+            "roles": [
+              "request",
+              "goal"
+            ],
+            "text": "The user wants one of their photographs to face the opening poem in the 2027 Fern booklet.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "location",
+            "roles": [
+              "state"
+            ],
+            "text": "The approved layout places both the opening poem and the facing page inside the booklet.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "photos",
+            "roles": [
+              "state"
+            ],
+            "text": "The user's photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+            "refs": [
+              "B"
+            ]
+          },
+          {
+            "id": "eligible",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "Any one of Reed, Fog or Pine meets the authorship and clearance requirements for the facing page.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The user accepts one of their photographs, and the facing page is an interior use covered by all three clearances."
+          }
+        ],
+        "edges": [
+          {
+            "from": "placement",
+            "to": "eligible",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The edition list identifies the user's three photographs and the layout establishes which clearance applies."
+          }
+        ],
+        "checks": [],
+        "question": null
+      }
+    },
+    "X10": {
+      "family": "57395cd7",
+      "answer": {
+        "nodes": [
+          {
+            "id": "renew",
+            "roles": [
+              "request",
+              "goal"
+            ],
+            "text": "Extend the user's museum loan of specimen L7 through 30 June 2027 in compliance with the renewal rules.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "term",
+            "roles": [
+              "state"
+            ],
+            "text": "The current loan card records L7 as out through 31 May 2027.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "reason",
+            "roles": [
+              "reason"
+            ],
+            "text": "An extension is still needed because the existing loan leaves June 2027 uncovered.",
+            "refs": [
+              "request",
+              "A"
+            ],
+            "basis": "inference",
+            "note": "The user seeks coverage through 30 June 2027."
+          },
+          {
+            "id": "retired",
+            "roles": [
+              "state"
+            ],
+            "text": "K8 was the original label for specimen L7 and is now retired.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "card",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The current loan card for L7 must show 30 June 2027 as the new end date.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The renewal rule requires the new end date on the current card for every extension."
+          },
+          {
+            "id": "index",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The index must also record 30 June 2027 as the new due date against retired label K8.",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "The index rule covers any retired label on renewal, and the card identifies K8 as retired."
+          }
+        ],
+        "edges": [
+          {
+            "from": "renew",
+            "to": "card",
+            "type": "includes",
+            "refs": [
+              "request",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The user requires a compliant extension, which requires the card entry."
+          },
+          {
+            "from": "renew",
+            "to": "index",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "C"
+            ],
+            "basis": "inference",
+            "note": "The retired label makes the additional index duty applicable to this renewal."
+          }
+        ],
+        "checks": [],
+        "question": null
+      }
+    },
+    "X09": {
+      "family": "4eaa34f3",
+      "answer": {
+        "graph": "Use exactly one of the user’s photos facing the opening poem in the 2027 Fern booklet (request). The facing page is inside the booklet (A), so Reed, Fog and Pine are all eligible (B). The restriction on Fog applies only to the jacket (C). The choice remains open.",
+        "question": "Which photograph should face the opening poem, Reed or Pine?"
+      }
+    },
+    "X12": {
+      "family": "4eaa34f3",
+      "answer": {
+        "nodes": [
+          {
+            "id": "pairing",
+            "roles": [
+              "request",
+              "goal"
+            ],
+            "text": "The user wants one of their own photographs placed opposite the opening poem in the 2027 Fern booklet.",
+            "refs": [
+              "request"
+            ]
+          },
+          {
+            "id": "spread",
+            "roles": [
+              "state"
+            ],
+            "text": "The approved layout places both the opening poem and its facing page inside the booklet.",
+            "refs": [
+              "A"
+            ]
+          },
+          {
+            "id": "photos",
+            "roles": [
+              "state"
+            ],
+            "text": "Reed, Fog and Pine are the user's three photographs for this edition. All three are cleared for interior use.",
+            "refs": [
+              "B"
+            ]
+          },
+          {
+            "id": "selection",
+            "roles": [
+              "part",
+              "limit"
+            ],
+            "text": "The facing page must feature one of Reed, Fog or Pine. Any of the three qualifies for this interior placement.",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The user asks for one photograph from their edition list and all three have clearance for the facing page's location."
+          }
+        ],
+        "edges": [
+          {
+            "from": "pairing",
+            "to": "selection",
+            "type": "includes",
+            "refs": [
+              "request",
+              "A",
+              "B"
+            ],
+            "basis": "inference",
+            "note": "The approved interior spread and the user's cleared list establish the eligible photographs for the requested pairing."
+          }
+        ],
+        "checks": [],
+        "question": null
+      }
+    }
+  }
+}

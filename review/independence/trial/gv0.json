@@ -1,0 +1,98 @@
+{
+  "4eaa34f3": {
+    "nodes": [
+      {
+        "id": "pairing",
+        "roles": ["request", "goal"],
+        "text": "The user wants one of their own photographs placed opposite the opening poem in the 2027 Fern booklet.",
+        "refs": ["request"]
+      },
+      {
+        "id": "spread",
+        "roles": ["state"],
+        "text": "The approved layout places both the opening poem and its facing page inside the booklet.",
+        "refs": ["A"]
+      },
+      {
+        "id": "photos",
+        "roles": ["state"],
+        "text": "Reed, Fog and Pine are the user's three photographs for this edition. All three are cleared for interior use.",
+        "refs": ["B"]
+      },
+      {
+        "id": "selection",
+        "roles": ["part", "limit"],
+        "text": "The facing page must feature one of Reed, Fog or Pine. Any of the three qualifies for this interior placement.",
+        "refs": ["request", "A", "B"],
+        "basis": "inference",
+        "note": "The user asks for one photograph from their edition list and all three have clearance for the facing page's location."
+      }
+    ],
+    "edges": [
+      {
+        "from": "pairing",
+        "to": "selection",
+        "type": "includes",
+        "refs": ["request", "A", "B"],
+        "basis": "inference",
+        "note": "The approved interior spread and the user's cleared list establish the eligible photographs for the requested pairing."
+      }
+    ],
+    "checks": [],
+    "question": null
+  },
+  "57395cd7": {
+    "nodes": [
+      {
+        "id": "renewal",
+        "roles": ["request", "goal"],
+        "text": "The user wants the museum loan of specimen L7 extended through 30 June 2027 in compliance with the renewal rules.",
+        "refs": ["request"]
+      },
+      {
+        "id": "term",
+        "roles": ["state"],
+        "text": "L7 is currently on loan through 31 May 2027.",
+        "refs": ["A"]
+      },
+      {
+        "id": "alias",
+        "roles": ["state"],
+        "text": "K8 was the original label for L7 and is now retired.",
+        "refs": ["A"]
+      },
+      {
+        "id": "card",
+        "roles": ["part", "limit"],
+        "text": "The current loan card for L7 must show the new end date of 30 June 2027.",
+        "refs": ["request", "B"]
+      },
+      {
+        "id": "index",
+        "roles": ["part", "limit"],
+        "text": "The index must also record 30 June 2027 as the new due date against every retired label for L7, including K8.",
+        "refs": ["request", "A", "C"],
+        "basis": "inference",
+        "note": "The index rule covers any retired label, and the current card identifies K8 as retired."
+      }
+    ],
+    "edges": [
+      {
+        "from": "renewal",
+        "to": "card",
+        "type": "includes",
+        "refs": ["request", "B"]
+      },
+      {
+        "from": "renewal",
+        "to": "index",
+        "type": "includes",
+        "refs": ["request", "A", "C"],
+        "basis": "inference",
+        "note": "Renewing L7 triggers the additional index requirement because its original label K8 is retired."
+      }
+    ],
+    "checks": [],
+    "question": null
+  }
+}

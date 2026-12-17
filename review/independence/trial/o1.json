@@ -1,0 +1,18 @@
+{
+  "57395cd7": {
+    "request": "Extend the museum loan of specimen L7 through 30 June 2027 under our renewal rules.",
+    "context": {
+      "A": "Registrar, current loan card §2 v3. L7 is out through 31 May 2027. Original label K8, now retired.",
+      "B": "Registrar, renewal rules §4 v2 in force. All loan extensions require the new end date on the current card.",
+      "C": "Registrar, index rules §6 v5 in force. On renewal, enter the new due date against any retired label too."
+    }
+  },
+  "4eaa34f3": {
+    "request": "For the 2027 Fern booklet, put one of my photographs opposite the opening poem.",
+    "context": {
+      "A": "Editor, approved layout v4 §1. The opening poem and its facing page are inside the booklet.",
+      "B": "User, Fern photo list v2 §3. My three photographs for this edition are Reed, Fog and Pine. All three are cleared for interior use.",
+      "C": "User, later note v1 §1. Keep Fog off the jacket. No other changes."
+    }
+  }
+}
