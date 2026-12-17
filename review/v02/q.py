@@ -89,7 +89,7 @@ def main(arm, action, *args):
         sys.exit('Use start then go')
     elif action == 'end':
         body = sys.stdin.read().strip()
-        assert args in (['ok'], ['gap']) and body
+        assert args in (('ok',), ('gap',)) and body
         emit(action, body, status=args[0])
         if n < last:
             n += 1
