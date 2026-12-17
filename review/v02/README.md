@@ -2,11 +2,11 @@
 
 **Recommendation · KEEP v0.2 for opt-in use.** Prefer it over v0.1. Keep native discovery available as the everyday default. The observed advantage under pressure rests on one case. v0.1 loaded the concept in every session. v0.2 skipped it in all eight sessions and matched or exceeded v0.1 on each scored task.
 
-[Skill](../../.agents/skills/ejj-context-discovery/SKILL.md) · [Optional concept](../../.agents/skills/ejj-context-discovery/references/concept.md) · [Package](../../dist/ejj-context-discovery-v0.2.zip) · [Frozen protocol](protocol.md) · [Measurements](measurements.csv)
+[Skill](https://github.com/ejacklab/ejj-context-discovery/blob/f3503d30a2b07809a18bf82bf70bc721de0ced9c/.agents/skills/ejj-context-discovery/SKILL.md) · [Optional concept](https://github.com/ejacklab/ejj-context-discovery/blob/f3503d30a2b07809a18bf82bf70bc721de0ced9c/.agents/skills/ejj-context-discovery/references/concept.md) · [Package](../../dist/ejj-context-discovery-v0.2.zip) · [Frozen protocol](protocol.md) · [Measurements](measurements.csv)
 
 ## Design change
 
-The [v0.1 algorithm](../../docs/11-context-discovery-algorithm.md) remains the historical baseline. v0.2 keeps its supplied context, direct sources and targeted follow-up levels. It makes the execution file self-contained, selects the source that can settle the particular claim, directs a final lookup toward a missing condition or assertion, and stops when all material gaps are settled or no useful permitted check fits. The [concept](../../.agents/skills/ejj-context-discovery/references/concept.md) remains available for background and unfamiliar distinctions. Discovery does not execute the underlying request.
+The [v0.1 algorithm](../../docs/11-context-discovery-algorithm.md) remains the historical baseline. v0.2 keeps its supplied context, direct sources and targeted follow-up levels. It makes the execution file self-contained, selects the source that can settle the particular claim, directs a final lookup toward a missing condition or assertion, and stops when all material gaps are settled or no useful permitted check fits. The [concept](https://github.com/ejacklab/ejj-context-discovery/blob/f3503d30a2b07809a18bf82bf70bc721de0ced9c/.agents/skills/ejj-context-discovery/references/concept.md) remains available for background and unfamiliar distinctions. Discovery does not execute the underlying request.
 
 ## What changed in the results?
 

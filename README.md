@@ -1,8 +1,8 @@
 # EJJ Context Discovery
 
-A two-file skill for finding the original evidence behind an everyday software development request in ChatGPT Work or Codex. It builds on [the v0.1 algorithm](docs/11-context-discovery-algorithm.md) and stops with the evidence and any material gaps.
+An independent, two-file skill for finding the original evidence behind an everyday software development request in ChatGPT Work or Codex. It builds on [the v0.1 algorithm](docs/11-context-discovery-algorithm.md) and stops with the evidence and any material gaps.
 
-**[Download the v0.2 package](dist/ejj-context-discovery-v0.2.zip)** · [Execution instructions](.agents/skills/ejj-context-discovery/SKILL.md) · [Engineering concept](.agents/skills/ejj-context-discovery/references/concept.md) · [Three-way comparison](review/v02/README.md)
+**[Download v0.3](dist/ejj-context-discovery-v0.3.zip)** · [Execution instructions](.agents/skills/ejj-context-discovery/SKILL.md) · [Engineering concept](.agents/skills/ejj-context-discovery/references/concept.md) · [Release checks](review/v03/README.md)
 
 ## Install
 
@@ -21,19 +21,29 @@ The archive contains only `SKILL.md` and `references/concept.md`. Keep them toge
 
 > Gather the project context behind “keep the second option”. Find the original proposals and any later correction. Leave unresolved approvals open.
 
-## What changed in v0.2?
+## When to use v0.3
 
-- **Optional background.** The execution instructions stand alone. Open the concept for requested background or an unfamiliar distinction. Ordinary discovery skips the reference.
-- **Source selection.** Match the source to the claim. A decision can establish approval. A definition can establish implementation. A regression assertion records an expectation. Only a relevant execution record can establish what ran.
-- **Stopping.** Reassess after each attempt. If a result cuts off a condition or assertion, target that passage. Stop when the material evidence is complete, or preserve the specific gap when nothing feasible remains. Skip searches that cannot settle any remaining question.
+Ask for discovery when an original decision, rule, implementation or assertion could change the work. Skip it when the request already supplies everything needed. The [concept](.agents/skills/ejj-context-discovery/references/concept.md) is optional.
 
-Discovery supplies context for later work. It never authorizes changes. See the [v0.2 trial and limitations](review/v02/README.md) for the comparison against native agents and v0.1. The [v0.1 archive](dist/ejj-context-discovery-v0.1.zip) and [original trial](review/v01/README.md) remain available.
+- **Choose the proof.** Follow a test input through to the matching action and assertion. A test documents an expectation. Only a run record can show what actually ran.
+- **Respect the remaining allowance.** If another step spent two of three lookups, discovery has one left. A failed lookup counts. Passing the same request back cannot renew the allowance.
+- **Return useful partial evidence.** If approval is private but the guard is accessible, check the guard and preserve the approval gap. Include the status, original passages, locations and unresolved questions.
+
+The skill works on its own. It does not install, invoke or require Intent Recovery, Evaluation or Impact Analysis. It grants no approval to act.
+
+## Release history
+
+| Version | Package | Evidence |
+| --- | --- | --- |
+| v0.3 | [Current ZIP](dist/ejj-context-discovery-v0.3.zip) | [Release checks and limitations](review/v03/README.md) |
+| v0.2 | [ZIP](dist/ejj-context-discovery-v0.2.zip) | [Comparison with native Codex and v0.1](review/v02/README.md) |
+| v0.1 | [ZIP](dist/ejj-context-discovery-v0.1.zip) | [Original trial](review/v01/README.md) |
 
 ## Design background
 
 The [owner’s use case](docs/10-software-development-baseline.md) explains the five sources. The [project overview](docs/01-overview.md) and [three-skill design](docs/design/01-skill-architecture.md) describe the wider proposed workflow with Evaluation and [EJJ Intent Recovery](https://github.com/ejacklab/ejj-intent-recovery). This package performs discovery only. The historical studies below concern the wider design.
 
-## Current specifications
+## Historical research and candidate specifications
 
 - [Minimum information checklist](docs/requirements/03-checklist.md) is the primary reference for the [candidate information requirements](docs/requirements/README.md).
 - [Schema and Evidence Integrity v0.2](docs/integrity/README.md) is an accepted candidate specification. Independent semantic review is mandatory before sending a clarification question or releasing a graph.

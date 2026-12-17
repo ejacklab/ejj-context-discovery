@@ -36,6 +36,18 @@ Suppose a maintainer asks whether an override survives and wants the regression 
 
 The same source can settle one question and leave another open. A local test describes the expected override. Only an applicable execution record can establish a particular CI result. If the private run is inaccessible, hand off the expectation and explain why that run remains unverified.
 
+A test can contain many unrelated assertions. For example, a route test may register a custom handler and later check several endpoints. Follow that route to its response and find the assertion that distinguishes custom output from a default response. Both might return 200.
+
+## What should a caller receive?
+
+Suppose Intent Recovery already knows the upload exception but needs its approval and current implementation. There is one lookup left. The approval record is private and the guard is accessible. Use the lookup on the guard, then return the useful evidence with the unresolved decision.
+
+An illustrative handoff might read as follows.
+
+> **Incomplete** · “Check the upload exception and who approved it.” At revision R, `upload.py` lines 42–43 read `if not body.replayable: return False`. The private decision record is inaccessible, so approval remains unknown. One lookup used, zero left. No deployment authorized by discovery.
+
+The caller can keep the guard and handle the missing approval separately. Forwarding the same request does not reset the limit.
+
 ## Where discovery ends
 
 Work may expose a conversation or shared document. Codex may expose a checkout with local changes. Verify what is available each time. Keep sensitive and unrelated material outside the handoff. A sufficient result is scoped to the evidence and known gaps. An incomplete result still preserves useful originals and explains the consequence of missing information.

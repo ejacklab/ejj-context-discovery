@@ -19,7 +19,13 @@ def check_packages():
     for name in ('frozen.sha256', 'candidate.sha256', 'results.sha256'):
         for entry in (here / name).read_text().splitlines():
             expected, path = entry.split()
-            assert sha256((root / path).read_bytes()).hexdigest() == expected, path
+            # Historical source hashes refer to the frozen v0.2 package.
+            if path.startswith('.agents/skills/'):
+                with ZipFile(root / 'dist/ejj-context-discovery-v0.2.zip') as archive:
+                    data = archive.read(path.removeprefix('.agents/skills/'))
+            else:
+                data = (root / path).read_bytes()
+            assert sha256(data).hexdigest() == expected, path
     folder = 'ejj-context-discovery'
     files = ['SKILL.md', 'references/concept.md']
     content = {'A': {'start': ''}}
@@ -30,8 +36,6 @@ def check_packages():
             for op, name in zip(('start', 'concept'), files):
                 text = z.read(f'{folder}/{name}').decode()
                 content[arm][op] = text
-                if arm == 'C':
-                    assert text == (root / '.agents/skills' / folder / name).read_text()
     meta = load('activation/registered.json')
     assert meta['enabled'] and meta['name'] == folder and meta['scope'] == 'repo'
     assert 'description: ' + meta['description'] in content['C']['start']
