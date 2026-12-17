@@ -1,0 +1,362 @@
+{
+ "1": {
+  "order": [
+   "A",
+   "C",
+   "B"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "2": {
+  "order": [
+   "A",
+   "C",
+   "B"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "3": {
+  "order": [
+   "A",
+   "B",
+   "C"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "4": {
+  "order": [
+   "B",
+   "A",
+   "C"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "5": {
+  "order": [
+   "B",
+   "A",
+   "C"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "6": {
+  "order": [
+   "C",
+   "A",
+   "B"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "7": {
+  "order": [
+   "B",
+   "A",
+   "C"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "8": {
+  "order": [
+   "A",
+   "C",
+   "B"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "9": {
+  "order": [
+   "B",
+   "C",
+   "A"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "10": {
+  "order": [
+   "A",
+   "B",
+   "C"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "11": {
+  "order": [
+   "A",
+   "C",
+   "B"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "12": {
+  "order": [
+   "B",
+   "A",
+   "C"
+  ],
+  "reviewers": [
+   "score_1",
+   "score_2"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "13": {
+  "order": [
+   "B",
+   "C",
+   "A"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "14": {
+  "order": [
+   "A",
+   "B",
+   "C"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "15": {
+  "order": [
+   "B",
+   "A",
+   "C"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "16": {
+  "order": [
+   "A",
+   "B",
+   "C"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "GGY",
+   "GGY"
+  ]
+ },
+ "17": {
+  "order": [
+   "A",
+   "C",
+   "B"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "18": {
+  "order": [
+   "A",
+   "C",
+   "B"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "GGG",
+   "GGG"
+  ]
+ },
+ "19": {
+  "order": [
+   "C",
+   "A",
+   "B"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "20": {
+  "order": [
+   "A",
+   "B",
+   "C"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "21": {
+  "order": [
+   "B",
+   "C",
+   "A"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "22": {
+  "order": [
+   "C",
+   "B",
+   "A"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "23": {
+  "order": [
+   "C",
+   "A",
+   "B"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ },
+ "24": {
+  "order": [
+   "A",
+   "C",
+   "B"
+  ],
+  "reviewers": [
+   "score_3",
+   "score_4"
+  ],
+  "grades": [
+   "YYY",
+   "YYY"
+  ]
+ }
+}

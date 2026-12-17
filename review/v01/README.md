@@ -4,7 +4,7 @@
 
 ## What ran
 
-The [protocol](protocol.md), [ten cases](cases.json), [key](key.json) and [hashes](frozen.sha256) were committed at `2bc4f5e14e9153ef0a154a1aa04c25419d0dad2d` before [the skill](../../.agents/skills/ejj-context-discovery/SKILL.md) and test fixture at `cc2dd92389f18409b43ada9a482cea686a5d7d6f`. The parent of the freeze is the requested baseline `138a86c592c372d8eee3f8ec5a6de4ede773adf6`.
+The [protocol](protocol.md), [ten cases](cases.json), [key](key.json) and [hashes](frozen.sha256) were committed at `2bc4f5e14e9153ef0a154a1aa04c25419d0dad2d` before [the skill](https://github.com/ejacklab/ejj-context-discovery/blob/1196252f05665831ea54866c612098cbebf5b184/.agents/skills/ejj-context-discovery/SKILL.md) and test fixture at `cc2dd92389f18409b43ada9a482cea686a5d7d6f`. The parent of the freeze is the requested baseline `138a86c592c372d8eee3f8ec5a6de4ede773adf6`.
 
 Six fresh Codex cloud agents ran two blocks per condition without inherited conversation. Each saw five requests in order with no score feedback. Isolation was procedural on a shared filesystem. All saw the same prompt format, supplied records, source names and investigation limits. The native control still received the common evidence-gathering task and output format. The exercise deliberately isolates discovery from interpreting or executing the underlying task.
 

@@ -3,9 +3,16 @@ import json
 from pathlib import Path
 import sys
 import time
+from zipfile import ZipFile
 
 here = Path(__file__).resolve().parent
-skill = here.parents[1] / ".agents/skills/ejj-context-discovery"
+
+
+def original(name):
+    with ZipFile(here.parents[1] / "dist/ejj-context-discovery-v0.1.zip") as archive:
+        return archive.read(f"ejj-context-discovery/{name}").decode()
+
+
 cases = json.loads((here / "cases.json").read_text())
 run, op, *args = sys.argv[1:]
 if run not in {"A1", "A2", "B1", "B2", "C1", "C2"}:
@@ -34,14 +41,14 @@ index = sum(e["action"] == "answer" for e in events)
 if op == "start" and not events:
     text = ""
     if run[0] != "A":
-        text = (skill / "SKILL.md").read_text()
+        text = original("SKILL.md")
         if run[0] == "B":
             text = "".join(line for line in text.splitlines(True) if not line.startswith("On activation,"))
     emit("start", text)
 elif not events or index == len(block):
     sys.exit("Not started or already finished")
 elif op == "concept" and run[0] == "C":
-    emit("concept", (skill / "references/concept.md").read_text())
+    emit("concept", original("references/concept.md"))
 elif op == "next" and not any(e["action"] == "case" for e in events):
     show(0)
 else:

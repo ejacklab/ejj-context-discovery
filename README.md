@@ -1,8 +1,8 @@
 # EJJ Context Discovery
 
-A two-file skill for finding the original evidence behind an everyday software development request in ChatGPT Work or Codex. It follows [the v0.1 algorithm](docs/11-context-discovery-algorithm.md) and stops with the evidence and any material gaps.
+A two-file skill for finding the original evidence behind an everyday software development request in ChatGPT Work or Codex. It builds on [the v0.1 algorithm](docs/11-context-discovery-algorithm.md) and stops with the evidence and any material gaps.
 
-**[Download the v0.1 package](dist/ejj-context-discovery-v0.1.zip)** · [Execution instructions](.agents/skills/ejj-context-discovery/SKILL.md) · [Engineering concept](.agents/skills/ejj-context-discovery/references/concept.md) · [Trial results and limitations](review/v01/README.md)
+**[Download the v0.2 package](dist/ejj-context-discovery-v0.2.zip)** · [Execution instructions](.agents/skills/ejj-context-discovery/SKILL.md) · [Engineering concept](.agents/skills/ejj-context-discovery/references/concept.md) · [Three-way comparison](review/v02/README.md)
 
 ## Install
 
@@ -21,9 +21,13 @@ The archive contains only `SKILL.md` and `references/concept.md`. Keep them toge
 
 > Gather the project context behind “keep the second option”. Find the original proposals and any later correction. Leave unresolved approvals open.
 
-The skill reads the concept when its relevant guidance is missing from context. It uses supplied messages first, then the closest applicable originals and only necessary follow-ups. It preserves restrictions and reports what could still change the task. A self-contained request can finish without any project reads.
+## What changed in v0.2?
 
-**Status** · v0.1 is an experimental candidate. The trial found equal evidence coverage in all three conditions. See [activation checks](review/v01/activation/README.md) for what the local Codex client and isolated agents actually did.
+- **Optional background.** The execution instructions stand alone. Open the concept for requested background or an unfamiliar distinction. Ordinary discovery skips the reference.
+- **Source selection.** Match the source to the claim. A decision can establish approval. A definition can establish implementation. A regression assertion records an expectation. Only a relevant execution record can establish what ran.
+- **Stopping.** Reassess after each attempt. If a result cuts off a condition or assertion, target that passage. Stop when the material evidence is complete, or preserve the specific gap when nothing feasible remains. Skip searches that cannot settle any remaining question.
+
+Discovery supplies context for later work. It never authorizes changes. See the [v0.2 trial and limitations](review/v02/README.md) for the comparison against native agents and v0.1. The [v0.1 archive](dist/ejj-context-discovery-v0.1.zip) and [original trial](review/v01/README.md) remain available.
 
 ## Design background
 

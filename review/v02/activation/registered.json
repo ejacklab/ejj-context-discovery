@@ -1,0 +1,8 @@
+{
+  "name": "ejj-context-discovery",
+  "description": "Gather original evidence for a software development request. Use to resolve project follow-ups, find applicable decisions or requirements, or check relevant code, tests and revisions before work. Stop at evidence collection. Skip unrelated research and standalone edits.",
+  "path": "/workspace/scratch/discovery02/unpacked/.agents/skills/ejj-context-discovery/SKILL.md",
+  "scope": "repo",
+  "enabled": true,
+  "pluginId": null
+}

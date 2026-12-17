@@ -9,7 +9,10 @@ from zipfile import ZipFile
 here = Path(__file__).resolve().parent
 root = here.parents[1]
 skill = root / ".agents/skills/ejj-context-discovery"
-files = {name: (skill / name).read_text() for name in ["SKILL.md", "references/concept.md"]}
+# The active working skill can advance independently of these v0.1 traces.
+with ZipFile(root / "dist/ejj-context-discovery-v0.1.zip") as archive:
+    files = {name: archive.read(f"{skill.name}/{name}").decode()
+             for name in ["SKILL.md", "references/concept.md"]}
 
 
 def rows(path):
@@ -17,7 +20,11 @@ def rows(path):
 
 
 def verify_package():
-    with ZipFile(root / "dist/ejj-context-discovery-v0.1.zip") as z:
+    archive_path = root / "dist/ejj-context-discovery-v0.1.zip"
+    assert sha256(archive_path.read_bytes()).hexdigest() == (
+        "930709f2c9b3c017ce76525ac4275bf9aff0873379709048ed2d40f32a28a288"
+    )
+    with ZipFile(archive_path) as z:
         assert sorted(z.namelist()) == sorted(f"{skill.name}/{p}" for p in files)
         for name, text in files.items():
             assert z.read(f"{skill.name}/{name}") == text.encode()
