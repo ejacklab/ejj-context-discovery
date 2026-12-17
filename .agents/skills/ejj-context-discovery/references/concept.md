@@ -1,0 +1,37 @@
+# Why recover working context?
+
+On a continuing project, “keep the old rule” can refer to a shipped behavior, an accepted exception or yesterday’s proposal. The engineer knows which discussion matters. A fresh ChatGPT Work or Codex session may see only part of it. Discovery gives the next step the original evidence needed to distinguish those possibilities.
+
+## What makes a source worth reading?
+
+Imagine two plausible answers to a missing fact. Would they change the task, its boundaries, a requirement or the authority to act? If so, find the closest original that can distinguish them. Otherwise leave the detail alone. This keeps a simple request cheap and gives short, ambiguous follow-ups room for investigation.
+
+| Source | Question it can settle |
+| --- | --- |
+| Current request | What exactly was asked, changed or excluded? |
+| Recent conversation | Which option was discussed, corrected or accepted? |
+| Project goal | Which outcome or audience makes the reference meaningful? |
+| Active requirements | Which duties, exceptions and acceptance criteria still apply? |
+| Codebase and documentation | What do the selected revision, tests and design actually say? |
+
+These are alternatives to consider. The current request can suffice on its own. A newer message can change one requirement while leaving others intact. A test describes an expectation. Its presence alone cannot establish that it ran.
+
+## Why read originals?
+
+A file path, search hit or generated summary can point the way. A missing condition can reverse the answer. In a small 30-question comparison reported by the owner, generated summaries omitted an implementation exception. Treat that result as motivation to check decisive passages. It gives no general speed or accuracy guarantee.
+
+For example, a guide says “retry failed uploads”. The implementation excludes uploads whose body cannot be replayed. Keep the guard and its surrounding branch with the file location and revision. Preserve the guide separately if the requirement remains disputed.
+
+## How far should you go?
+
+- **L0.** “Compare the two options above, no edits.” If both proposals are visible, retain their wording and the exclusion. No repository search is needed.
+- **L1.** “Which validation applies to the import endpoint?” Load the applicable endpoint definition or requirement. A similarly named export validator belongs to a different task.
+- **L2.** The definition delegates validation to a named compatibility rule. Follow that reference if the rule could change which inputs are covered. Stop once the distinction is settled.
+
+Depth describes distance from the request. The lookup allowance limits total work across all gaps. If the first check fails, the remaining allowance might still cover another original. If a decision is inaccessible, keep any visible proposal and say approval is unknown. Never infer rejection or permission from a failed read.
+
+## Where discovery ends
+
+Work may expose a conversation or shared document. Codex may expose a checkout with local changes. Verify what is available each time. Keep sensitive and unrelated material outside the handoff. A sufficient result is scoped to the evidence and known gaps. An incomplete result still preserves useful originals and explains the consequence of missing information.
+
+The next step can interpret the request or evaluate coverage. Finding a reference to a migration does not authorize running it or require tracing every affected component.
