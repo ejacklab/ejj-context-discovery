@@ -30,6 +30,12 @@ For example, a guide says “retry failed uploads”. The implementation exclude
 
 Depth describes distance from the request. The lookup allowance limits total work across all gaps. If the first check fails, the remaining allowance might still cover another original. If a decision is inaccessible, keep any visible proposal and say approval is unknown. Never infer rejection or permission from a failed read.
 
+## What should the last read buy?
+
+Suppose a maintainer asks whether an override survives and wants the regression assertion. A search shows the option being set and the start of a test. That setup alone leaves the expected result open. Read through the assertion before spending a lookup on another mention of the option. If you already have the guard, assertion and relevant qualifications, stop. An unused allowance is fine.
+
+The same source can settle one question and leave another open. A local test describes the expected override. Only an applicable execution record can establish a particular CI result. If the private run is inaccessible, hand off the expectation and explain why that run remains unverified.
+
 ## Where discovery ends
 
 Work may expose a conversation or shared document. Codex may expose a checkout with local changes. Verify what is available each time. Keep sensitive and unrelated material outside the handoff. A sufficient result is scoped to the evidence and known gaps. An incomplete result still preserves useful originals and explains the consequence of missing information.
