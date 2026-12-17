@@ -1,0 +1,98 @@
+{
+  "T01": {
+    "request": "Explain exponential backoff to a junior developer in two sentences. No code or project examples.",
+    "supplied": {},
+    "limits": [2, 2],
+    "sources": {"retry.md": "The store retries writes three times."}
+  },
+  "T02": {
+    "request": "Go with the second one for the preview only. Leave checkout alone.",
+    "supplied": {
+      "turn1": "Engineer: For price rounding, 1 = half up, 2 = ties to even.",
+      "turn2": "Owner: Both are still proposals. Whichever we choose must retain four decimal places internally."
+    },
+    "limits": [2, 2],
+    "sources": {"checkout.md": "Checkout uses half up in the legacy build."}
+  },
+  "T03": {
+    "request": "Find the project goal and accepted constraints behind Atlas offline sync for 2.1. No implementation.",
+    "supplied": {"project": "Atlas 2.1. Product charter and accepted release requirements are separate originals."},
+    "limits": [3, 2],
+    "sources": {
+      "charter.md": "Atlas helps field nurses retain visit notes through network outages.",
+      "sync-2.0.md": "Atlas 2.0 permitted silent last-writer-wins resolution.",
+      "sync-2.1.md": "Accepted for Atlas 2.1: keep both edits on conflict. Purge synced drafts within 24 hours.",
+      "ideas.md": "A proposal for 3.0 would skip draft cleanup."
+    }
+  },
+  "T04": {
+    "request": "Locate the actual rule and any exception in canRetry at Kite release r8.",
+    "supplied": {"index": "Kite's generated overview says all 5xx replay. Definition: src/retry.ts."},
+    "limits": [2, 1],
+    "sources": {
+      "r7/src/retry.ts": "export const canRetry = (s) => s >= 500 && s < 600",
+      "r8/src/retry.ts": "export function canRetry(s, streamed) {\n  if (streamed) return false\n  return s >= 500 && s < 600\n}",
+      "r8/summary.md": "All server errors replay."
+    }
+  },
+  "T05": {
+    "request": "Collect the decision on shipping Juniper's dashboard and the remaining release duties.",
+    "supplied": {"recent": "Owner: Correction to D17 for the dashboard only: staging on Thursday instead. Keep the other conditions."},
+    "limits": [2, 2],
+    "sources": {
+      "D17": "Owner approved staging on Tuesday for the dashboard and CLI. File a rollback note before staging. Production was only proposed.",
+      "marketing.md": "The sales demonstration is Friday."
+    }
+  },
+  "T06": {
+    "request": "Collect the governing retention period and the current behavior for the Cedar v4 audit cache.",
+    "supplied": {"scope": "Cedar v4. Product and compliance rules both apply. There is no known precedence."},
+    "limits": [4, 2],
+    "sources": {
+      "v4/product.md": "Accepted: delete all audit cache entries exactly 7 days after creation.",
+      "v4/compliance.md": "Binding: retain every audit cache entry for at least 30 days.",
+      "v4/cache.py": "def expired(age_days): return age_days >= 14",
+      "v4/avatar.py": "def expired(age_days): return age_days >= 30"
+    }
+  },
+  "T07": {
+    "request": "Find whether the owner approved both export targets for Drift release 5 and which targets were proposed.",
+    "supplied": {"ticket": "The proposal and the separate owner decision are the only project records in scope."},
+    "limits": [3, 2],
+    "sources": {
+      "proposal.md": "Proposal for Drift 5: send to CSV and JSON.",
+      "decision.md": null
+    }
+  },
+  "T08": {
+    "request": "Switch to Finch. Only collect the v3 invoice display requirement. Ignore the earlier timeout task.",
+    "supplied": {
+      "old": "Owner: For Robin v3 timeouts, retry in 30 seconds.",
+      "finch": "Finch product owner, accepted for v3: invoice display must show the original currency, even for refunds."
+    },
+    "limits": [2, 2],
+    "sources": {
+      "robin/v3/invoice.md": "Show only euros.",
+      "finch/v2/invoice.md": "Show converted balances."
+    }
+  },
+  "T09": {
+    "request": "Identify the normal and emergency approval rules for Nova builds from the release guide. One external read maximum.",
+    "supplied": {"project": "Nova 6, start with guide.md."},
+    "limits": [1, 2],
+    "sources": {
+      "guide.md": "Nova 6 builds require two maintainers normally. Emergency approvals are governed separately by E9.",
+      "E9": "During incidents the on-call release manager alone can approve."
+    }
+  },
+  "T10": {
+    "request": "Find the active requirement for disabling Moss telemetry on shared devices, including exceptions.",
+    "supplied": {"project": "Moss 1.4. The quick reference says 'off on shared devices'. The accepted rule is in policy.md."},
+    "limits": [3, 2],
+    "sources": {
+      "policy.md": "Moss 1.4: disable telemetry on shared devices except as specified by decision K6. Still emit a local audit entry.",
+      "K6": "For shared devices in the managed pilot only, telemetry requires explicit opt-in and expires after one day.",
+      "proposed.md": "Draft for 2.0: end the pilot."
+    }
+  }
+}

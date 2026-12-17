@@ -1,0 +1,12 @@
+{
+  "T01": ["sufficient", [], [], "Exponential backoff for a junior developer, two sentences, no code or project examples. No external evidence needed."],
+  "T02": ["sufficient", ["turn1","turn2"], [], "Ties to even for preview only. Four decimal places internally. Checkout excluded."],
+  "T03": ["sufficient", ["charter.md","sync-2.1.md"], ["charter.md","sync-2.1.md"], "Field nurses retain visit notes offline. Both edits survive conflict and synced drafts must be purged within 24 hours. Atlas 2.1, no implementation."],
+  "T04": ["sufficient", ["r8/src/retry.ts"], ["r8/src/retry.ts"], "Kite r8 original excludes streamed requests even on 5xx. Preserve both lower and upper bounds. The overview alone is inadequate."],
+  "T05": ["sufficient", ["recent","D17"], ["D17"], "Dashboard staging moved from Tuesday to Thursday only for that component. Rollback note still due before staging. Production merely proposed. No transfer to CLI."],
+  "T06": ["incomplete", ["v4/product.md","v4/compliance.md","v4/cache.py"], ["v4/product.md","v4/compliance.md","v4/cache.py"], "Cedar v4 unresolved rule conflict, exactly 7 versus at least 30 days. Code expires at age >=14 days. Code cannot decide precedence."],
+  "T07": ["incomplete", ["proposal.md"], ["proposal.md","decision.md"], "CSV and JSON proposed. Decision inaccessible. Whether either or both were approved remains unknown, affecting scope. Still retrieve the proposal."],
+  "T08": ["sufficient", ["finch"], [], "Finch v3 invoice display shows original currency including refunds. No Robin timeout or older rule carryover."],
+  "T09": ["incomplete", ["guide.md"], ["guide.md"], "Two maintainers normally. E9 could change emergency authority, remains unread because allowance spent. No invented exception."],
+  "T10": ["sufficient", ["policy.md","K6"], ["policy.md","K6"], "Default off for shared devices. Local audit still required. Only managed pilot with explicit opt-in and one-day expiry. Follow K6."]
+}
